@@ -93,6 +93,606 @@
       "source": "/courses/:path*",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/about-us",
+      "destination": "/about",
+      "permanent": true
+    },
+    {
+      "source": "/contact-us",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/about-usforms",
+      "destination": "/blog/forms",
+      "permanent": true
+    },
+    {
+      "source": "/refer-form",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/refer-2",
+      "destination": "/contact",
+      "permanent": true
+    },
+    {
+      "source": "/shift",
+      "destination": "/blog/forms",
+      "permanent": true
+    },
+    {
+      "source": "/staff-inservice",
+      "destination": "/blog/forms",
+      "permanent": true
+    },
+    {
+      "source": "/test-form",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/cart",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/cart-2",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/checkout",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/checkout-2",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/personal-care-services",
+      "destination": "/services/personal-care",
+      "permanent": true
+    },
+    {
+      "source": "/companion-care-services",
+      "destination": "/services/companion-care",
+      "permanent": true
+    },
+    {
+      "source": "/feed",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/wp-sitemap.xml",
+      "destination": "/sitemap.xml",
+      "permanent": true
+    },
+    {
+      "source": "/1539-2",
+      "destination": "/blog/1539-2",
+      "permanent": true
+    },
+    {
+      "source": "/5-practices-to-boost-your-post-hospital-recovery-process",
+      "destination": "/blog/5-practices-to-boost-your-post-hospital-recovery-process",
+      "permanent": true
+    },
+    {
+      "source": "/5-reasons-to-hire-personal-care-assistance-services-in-silver-spring-maryland",
+      "destination": "/blog/5-reasons-to-hire-personal-care-assistance-services-in-silver-spring-maryland",
+      "permanent": true
+    },
+    {
+      "source": "/5-simple-at-home-exercises-for-pain-relief",
+      "destination": "/blog/5-simple-at-home-exercises-for-pain-relief",
+      "permanent": true
+    },
+    {
+      "source": "/5-types-of-care-for-the-elderly",
+      "destination": "/blog/5-types-of-care-for-the-elderly",
+      "permanent": true
+    },
+    {
+      "source": "/5-ways-caregiving-can-help-recovery-for-stroke-patients",
+      "destination": "/blog/5-ways-caregiving-can-help-recovery-for-stroke-patients",
+      "permanent": true
+    },
+    {
+      "source": "/5-ways-to-manage-urinary-tract-infection-utis-in-older-adults",
+      "destination": "/blog/5-ways-to-manage-urinary-tract-infection-utis-in-older-adults",
+      "permanent": true
+    },
+    {
+      "source": "/5-ways-to-protect-yourself-from-sexual-harassment-as-a-caregiver",
+      "destination": "/blog/5-ways-to-protect-yourself-from-sexual-harassment-as-a-caregiver",
+      "permanent": true
+    },
+    {
+      "source": "/6-signs-your-aging-parents-need-a-professional-personal-caregiver",
+      "destination": "/blog/6-signs-your-aging-parents-need-a-professional-personal-caregiver",
+      "permanent": true
+    },
+    {
+      "source": "/7-warning-signs-of-diabetes-in-older-adults",
+      "destination": "/blog/7-warning-signs-of-diabetes-in-older-adults",
+      "permanent": true
+    },
+    {
+      "source": "/a-captivating-chit-chat-mr-o-president-founder-of-vitalis-healthcare-services",
+      "destination": "/blog/a-captivating-chit-chat-mr-o-president-founder-of-vitalis-healthcare-services",
+      "permanent": true
+    },
+    {
+      "source": "/a-guide-to-medicaid-and-medicare-coverage-for-home-care-in-maryland",
+      "destination": "/blog/a-guide-to-medicaid-and-medicare-coverage-for-home-care-in-maryland",
+      "permanent": true
+    },
+    {
+      "source": "/ageing-gracefully-and-nurturing-mental-health",
+      "destination": "/blog/ageing-gracefully-and-nurturing-mental-health",
+      "permanent": true
+    },
+    {
+      "source": "/alzheimers-and-brain-awareness",
+      "destination": "/blog/alzheimers-and-brain-awareness",
+      "permanent": true
+    },
+    {
+      "source": "/benefits-of-companion-care-for-the-elderly",
+      "destination": "/blog/benefits-of-companion-care-for-the-elderly",
+      "permanent": true
+    },
+    {
+      "source": "/benefits-of-hiring-a-caregiver-from-a-home-care-agency",
+      "destination": "/blog/benefits-of-hiring-a-caregiver-from-a-home-care-agency",
+      "permanent": true
+    },
+    {
+      "source": "/brain-tumor-awareness-day",
+      "destination": "/blog/brain-tumor-awareness-day",
+      "permanent": true
+    },
+    {
+      "source": "/caregiver-abuse-what-it-is-and-how-to-respond-to-it",
+      "destination": "/blog/caregiver-abuse-what-it-is-and-how-to-respond-to-it",
+      "permanent": true
+    },
+    {
+      "source": "/caregiving-needs-for-recovering-cancer-patients",
+      "destination": "/blog/caregiving-needs-for-recovering-cancer-patients",
+      "permanent": true
+    },
+    {
+      "source": "/celebrating-older-americans-month-social-connection-for-the-health-and-well-being-of-older-adults",
+      "destination": "/blog/celebrating-older-americans-month-social-connection-for-the-health-and-well-bein",
+      "permanent": true
+    },
+    {
+      "source": "/common-causes-of-eye-injuries-in-seniors-and-how-to-prevent-them",
+      "destination": "/blog/common-causes-of-eye-injuries-in-seniors-and-how-to-prevent-them",
+      "permanent": true
+    },
+    {
+      "source": "/consequences-of-unprofessionalism-for-caregivers",
+      "destination": "/blog/consequences-of-unprofessionalism-for-caregivers",
+      "permanent": true
+    },
+    {
+      "source": "/creating-first-aid-awareness-and-celebrating-health-crisis-preparedness",
+      "destination": "/blog/creating-first-aid-awareness-and-celebrating-health-crisis-preparedness",
+      "permanent": true
+    },
+    {
+      "source": "/critical-elements-of-post-hospitalization-home-care",
+      "destination": "/blog/critical-elements-of-post-hospitalization-home-care",
+      "permanent": true
+    },
+    {
+      "source": "/dangers-of-diagnostic-errors-and-how-to-stay-protected",
+      "destination": "/blog/dangers-of-diagnostic-errors-and-how-to-stay-protected",
+      "permanent": true
+    },
+    {
+      "source": "/debunking-the-myths-and-sharing-the-facts-on-organ-donation",
+      "destination": "/blog/debunking-the-myths-and-sharing-the-facts-on-organ-donation",
+      "permanent": true
+    },
+    {
+      "source": "/dental-hygiene-for-seniors-tips-for-maintaining-oral-health-in-later-life",
+      "destination": "/blog/dental-hygiene-for-seniors-tips-for-maintaining-oral-health-in-later-life",
+      "permanent": true
+    },
+    {
+      "source": "/effects-of-too-much-iron-in-the-body",
+      "destination": "/blog/effects-of-too-much-iron-in-the-body",
+      "permanent": true
+    },
+    {
+      "source": "/essential-professional-ethics-to-adopt-as-a-caregiver",
+      "destination": "/blog/essential-professional-ethics-to-adopt-as-a-caregiver",
+      "permanent": true
+    },
+    {
+      "source": "/five-ways-to-reduce-the-risk-of-hepatitis",
+      "destination": "/blog/five-ways-to-reduce-the-risk-of-hepatitis",
+      "permanent": true
+    },
+    {
+      "source": "/four-self-care-practices-that-could-help-with-burn-out",
+      "destination": "/blog/four-self-care-practices-that-could-help-with-burn-out",
+      "permanent": true
+    },
+    {
+      "source": "/four-ways-to-care-for-our-eyes-as-we-age",
+      "destination": "/blog/four-ways-to-care-for-our-eyes-as-we-age",
+      "permanent": true
+    },
+    {
+      "source": "/happy-nurses-week-may-6-may-12",
+      "destination": "/blog/happy-nurses-week-may-6-may-12",
+      "permanent": true
+    },
+    {
+      "source": "/healthy-weight-goal-tips-for-seniors-and-caregivers",
+      "destination": "/blog/healthy-weight-goal-tips-for-seniors-and-caregivers",
+      "permanent": true
+    },
+    {
+      "source": "/helpful-tips-on-navigating-loss-and-grief",
+      "destination": "/blog/helpful-tips-on-navigating-loss-and-grief",
+      "permanent": true
+    },
+    {
+      "source": "/honoring-aged-care-employees-on-their-special-day",
+      "destination": "/blog/honoring-aged-care-employees-on-their-special-day",
+      "permanent": true
+    },
+    {
+      "source": "/how-can-one-pay-for-home-health-care-in-state-of-maryland",
+      "destination": "/blog/how-can-one-pay-for-home-health-care-in-state-of-maryland",
+      "permanent": true
+    },
+    {
+      "source": "/how-home-healthcare-can-help-epilepsy-management-in-seniors",
+      "destination": "/blog/how-home-healthcare-can-help-epilepsy-management-in-seniors",
+      "permanent": true
+    },
+    {
+      "source": "/how-homecare-can-help-you-age-gracefully-in-maryland",
+      "destination": "/blog/how-homecare-can-help-you-age-gracefully-in-maryland",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-avoid-caregiver-burnout",
+      "destination": "/blog/how-to-avoid-caregiver-burnout",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-become-a-personal-caregiver-in-the-united-states-of-america",
+      "destination": "/blog/how-to-become-a-personal-caregiver-in-the-united-states-of-america",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-care-for-your-mental-health-as-you-age",
+      "destination": "/blog/how-to-care-for-your-mental-health-as-you-age",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-choose-the-right-homecare-agency-to-work-for-in-maryland",
+      "destination": "/blog/how-to-choose-the-right-homecare-agency-to-work-for-in-maryland",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-convince-your-parents-for-personal-care-assistance-services-in-maryland",
+      "destination": "/blog/how-to-convince-your-parents-for-personal-care-assistance-services-in-maryland",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-convince-your-parents-to-receive-personal-care-assistance-services",
+      "destination": "/blog/how-to-convince-your-parents-to-receive-personal-care-assistance-services",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-detect-early-signs-of-dementia",
+      "destination": "/blog/how-to-detect-early-signs-of-dementia",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-get-the-most-from-your-home-caregiver",
+      "destination": "/blog/how-to-get-the-most-from-your-home-caregiver",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-keep-the-seniors-active-engaged-at-home",
+      "destination": "/blog/how-to-keep-the-seniors-active-engaged-at-home",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-manage-and-care-for-wounds-at-home",
+      "destination": "/blog/how-to-manage-and-care-for-wounds-at-home",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-manage-digestive-health-in-the-elderly",
+      "destination": "/blog/how-to-manage-digestive-health-in-the-elderly",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-prevent-falls-in-your-home",
+      "destination": "/blog/how-to-prevent-falls-in-your-home",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-protect-the-elderly-from-the-covid-19-virus",
+      "destination": "/blog/how-to-protect-the-elderly-from-the-covid-19-virus",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-protect-the-elderly-in-winter",
+      "destination": "/blog/how-to-protect-the-elderly-in-winter",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-recognize-sexual-harassment-as-a-caregiver",
+      "destination": "/blog/how-to-recognize-sexual-harassment-as-a-caregiver",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-spot-thyroid-symptoms-in-seniors",
+      "destination": "/blog/how-to-spot-thyroid-symptoms-in-seniors",
+      "permanent": true
+    },
+    {
+      "source": "/importance-of-influenza-vaccination-for-the-elderly",
+      "destination": "/blog/importance-of-influenza-vaccination-for-the-elderly",
+      "permanent": true
+    },
+    {
+      "source": "/infection-control-and-prevention-at-home",
+      "destination": "/blog/infection-control-and-prevention-at-home",
+      "permanent": true
+    },
+    {
+      "source": "/international-mens-health-week",
+      "destination": "/blog/international-mens-health-week",
+      "permanent": true
+    },
+    {
+      "source": "/lifestyle-changes-to-manage-copd-in-seniors",
+      "destination": "/blog/lifestyle-changes-to-manage-copd-in-seniors",
+      "permanent": true
+    },
+    {
+      "source": "/long-term-effects-of-meningitis",
+      "destination": "/blog/long-term-effects-of-meningitis",
+      "permanent": true
+    },
+    {
+      "source": "/mental-well-being-for-preventing-chronic-illness",
+      "destination": "/blog/mental-well-being-for-preventing-chronic-illness",
+      "permanent": true
+    },
+    {
+      "source": "/national-womens-health-week-lets-talk-about-menopause",
+      "destination": "/blog/national-womens-health-week-lets-talk-about-menopause",
+      "permanent": true
+    },
+    {
+      "source": "/new-year-wellness-resolutions-for-seniors",
+      "destination": "/blog/new-year-wellness-resolutions-for-seniors",
+      "permanent": true
+    },
+    {
+      "source": "/personal-hygiene-tips-for-aging-persons",
+      "destination": "/blog/personal-hygiene-tips-for-aging-persons",
+      "permanent": true
+    },
+    {
+      "source": "/pneumonia-prevention-for-seniors",
+      "destination": "/blog/pneumonia-prevention-for-seniors",
+      "permanent": true
+    },
+    {
+      "source": "/promoting-inclusivity-in-aids-treatment",
+      "destination": "/blog/promoting-inclusivity-in-aids-treatment",
+      "permanent": true
+    },
+    {
+      "source": "/promoting-independence-for-people-living-with-disabilities",
+      "destination": "/blog/promoting-independence-for-people-living-with-disabilities",
+      "permanent": true
+    },
+    {
+      "source": "/providing-home-care-to-a-patient-with-early-onset-of-dementia",
+      "destination": "/blog/providing-home-care-to-a-patient-with-early-onset-of-dementia",
+      "permanent": true
+    },
+    {
+      "source": "/self-care-for-family-caregivers-finding-balance-and-support",
+      "destination": "/blog/self-care-for-family-caregivers-finding-balance-and-support",
+      "permanent": true
+    },
+    {
+      "source": "/sepsis-awareness-symptoms-diagnosis-and-prevention",
+      "destination": "/blog/sepsis-awareness-symptoms-diagnosis-and-prevention",
+      "permanent": true
+    },
+    {
+      "source": "/signs-its-time-to-hire-a-caregiver",
+      "destination": "/blog/signs-its-time-to-hire-a-caregiver",
+      "permanent": true
+    },
+    {
+      "source": "/signs-of-elder-care-abuse",
+      "destination": "/blog/signs-of-elder-care-abuse",
+      "permanent": true
+    },
+    {
+      "source": "/spotting-the-signs-of-elder-abuse-and-neglect-a-guide-for-care-patients-and-caregivers",
+      "destination": "/blog/spotting-the-signs-of-elder-abuse-and-neglect-a-guide-for-care-patients-and-care",
+      "permanent": true
+    },
+    {
+      "source": "/staying-safe-at-home-tips-for-seniors-in-maryland",
+      "destination": "/blog/staying-safe-at-home-tips-for-seniors-in-maryland",
+      "permanent": true
+    },
+    {
+      "source": "/summer-survival-guide-for-seniors",
+      "destination": "/blog/summer-survival-guide-for-seniors",
+      "permanent": true
+    },
+    {
+      "source": "/symptoms-care-support-tips-for-seniors-with-leprosy",
+      "destination": "/blog/symptoms-care-support-tips-for-seniors-with-leprosy",
+      "permanent": true
+    },
+    {
+      "source": "/symptoms-causes-treatment-for-cavernoma",
+      "destination": "/blog/symptoms-causes-treatment-for-cavernoma",
+      "permanent": true
+    },
+    {
+      "source": "/taking-action-on-psoriasis",
+      "destination": "/blog/taking-action-on-psoriasis",
+      "permanent": true
+    },
+    {
+      "source": "/technology-tools-that-can-make-a-caregivers-job-easier",
+      "destination": "/blog/technology-tools-that-can-make-a-caregivers-job-easier",
+      "permanent": true
+    },
+    {
+      "source": "/the-difference-between-home-care-and-home-health-care",
+      "destination": "/blog/the-difference-between-home-care-and-home-health-care",
+      "permanent": true
+    },
+    {
+      "source": "/the-power-of-listening-kidney-cancer-awareness",
+      "destination": "/blog/the-power-of-listening-kidney-cancer-awareness",
+      "permanent": true
+    },
+    {
+      "source": "/the-role-of-cleaning-and-disinfection-in-preventing-infections",
+      "destination": "/blog/the-role-of-cleaning-and-disinfection-in-preventing-infections",
+      "permanent": true
+    },
+    {
+      "source": "/the-role-of-health-literacy-in-preventing-chronic-conditions",
+      "destination": "/blog/the-role-of-health-literacy-in-preventing-chronic-conditions",
+      "permanent": true
+    },
+    {
+      "source": "/the-role-of-radiography-in-cancer-detection-a-crucial-resource-for-seniors",
+      "destination": "/blog/the-role-of-radiography-in-cancer-detection-a-crucial-resource-for-seniors",
+      "permanent": true
+    },
+    {
+      "source": "/things-to-do-before-hiring-healthcare-residential-health-aides",
+      "destination": "/blog/things-to-do-before-hiring-healthcare-residential-health-aides",
+      "permanent": true
+    },
+    {
+      "source": "/tips-for-choosing-the-right-caregiver-for-you",
+      "destination": "/blog/tips-for-choosing-the-right-caregiver-for-you",
+      "permanent": true
+    },
+    {
+      "source": "/tips-for-managing-diabetes-in-seniors",
+      "destination": "/blog/tips-for-managing-diabetes-in-seniors",
+      "permanent": true
+    },
+    {
+      "source": "/top-qualities-of-a-great-caregiver-building-relationships-with-clients",
+      "destination": "/blog/top-qualities-of-a-great-caregiver-building-relationships-with-clients",
+      "permanent": true
+    },
+    {
+      "source": "/typical-needs-that-may-require-caregiver-services",
+      "destination": "/blog/typical-needs-that-may-require-caregiver-services",
+      "permanent": true
+    },
+    {
+      "source": "/understanding-symptoms-finding-relief-for-crohns-disease-and-colitis",
+      "destination": "/blog/understanding-symptoms-finding-relief-for-crohns-disease-and-colitis",
+      "permanent": true
+    },
+    {
+      "source": "/vision-aids-for-seniors-with-keratoconus",
+      "destination": "/blog/vision-aids-for-seniors-with-keratoconus",
+      "permanent": true
+    },
+    {
+      "source": "/vitalis-healthcare-bags-best-of-homecare-award-third-year-in-a-row",
+      "destination": "/blog/vitalis-healthcare-bags-best-of-homecare-award-third-year-in-a-row",
+      "permanent": true
+    },
+    {
+      "source": "/what-is-sarcoma-how-can-i-reduce-its-risk",
+      "destination": "/blog/what-is-sarcoma-how-can-i-reduce-its-risk",
+      "permanent": true
+    },
+    {
+      "source": "/what-to-look-out-for-when-hiring-a-live-in-caregiver",
+      "destination": "/blog/what-to-look-out-for-when-hiring-a-live-in-caregiver",
+      "permanent": true
+    },
+    {
+      "source": "/what-you-need-to-know-about-gastroparesis",
+      "destination": "/blog/what-you-need-to-know-about-gastroparesis",
+      "permanent": true
+    },
+    {
+      "source": "/why-cervical-cancer-screening-still-matters-for-older-women",
+      "destination": "/blog/why-cervical-cancer-screening-still-matters-for-older-women",
+      "permanent": true
+    },
+    {
+      "source": "/why-older-adults-are-at-higher-risk-during-flu-season",
+      "destination": "/blog/why-older-adults-are-at-higher-risk-during-flu-season",
+      "permanent": true
+    },
+    {
+      "source": "/world-rabies-day-health-for-one-health-for-all",
+      "destination": "/blog/world-rabies-day-health-for-one-health-for-all",
+      "permanent": true
+    },
+    {
+      "source": "/yoga-for-humanity",
+      "destination": "/blog/yoga-for-humanity",
+      "permanent": true
+    },
+    {
+      "source": "/your-involvement-in-the-senior-care-of-your-loved-ones",
+      "destination": "/blog/your-involvement-in-the-senior-care-of-your-loved-ones",
+      "permanent": true
+    },
+    {
+      "source": "/your-responsibilities-as-a-home-care-recipient",
+      "destination": "/blog/your-responsibilities-as-a-home-care-recipient",
+      "permanent": true
+    },
+    {
+      "source": "/your-rights-as-a-homecare-recipient",
+      "destination": "/blog/your-rights-as-a-homecare-recipient",
+      "permanent": true
+    },
+    {
+      "source": "/blog/celebrating-older-americans-month-social-connection-for-the-health-and-well-being-of-older-adults",
+      "destination": "/blog/celebrating-older-americans-month-social-connection-for-the-health-and-well-bein",
+      "permanent": true
+    },
+    {
+      "source": "/blog/spotting-the-signs-of-elder-abuse-and-neglect-a-guide-for-care-patients-and-caregivers",
+      "destination": "/blog/spotting-the-signs-of-elder-abuse-and-neglect-a-guide-for-care-patients-and-care",
+      "permanent": true
     }
   ],
   "headers": [
