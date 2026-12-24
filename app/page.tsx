@@ -1,6 +1,7 @@
 import { Q } from '@/lib/data/survey-quotes'
 import type { Metadata } from 'next'
 import Image from 'next/image'
+import Link from 'next/link'
 import Nav from '@/components/Nav'
 import TrustBar from '@/components/TrustBar'
 import Footer from '@/components/Footer'
@@ -128,16 +129,29 @@ export default function HomePage() {
               Whether your loved one needs a friendly face, help with daily tasks, or skilled medical care at home, we have a trained and supervised team ready to help.
             </p>
           </div>
-          <div className="three-col">
+          <div style={{ background: 'var(--g-dk)', borderRadius: '14px', padding: '32px 32px 28px', marginBottom: '20px' }}>
+            <span style={{ display: 'inline-block', background: '#c0dd97', color: 'var(--g-dk)', borderRadius: '20px', padding: '4px 12px', fontSize: '12px', fontWeight: 500, marginBottom: '14px' }}>Maryland Medicaid programs</span>
+            <h3 style={{ fontFamily: 'var(--font-lora),Georgia,serif', fontSize: '26px', fontWeight: 500, lineHeight: 1.3, color: '#eaf3de', marginBottom: '10px' }}>Community First Choice &amp; Medicaid Waiver care</h3>
+            <p style={{ fontSize: '15px', lineHeight: 1.75, color: '#dcebc8', maxWidth: '760px', marginBottom: '18px' }}>
+              Yes, we accept them. Community First Choice (CFC), Community Personal Assistance Services (CPAS) and the Community Options Waiver can pay for a caregiver at home for people who qualify. Most of our clients use one of these programs. You can choose your agency, and we will explain how to apply.
+            </p>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: '12px 24px', alignItems: 'center' }}>
+              <Link href="/services/medicaid-waiver" style={{ background: '#c0dd97', color: 'var(--g-dk)', borderRadius: '8px', padding: '12px 20px', fontSize: '14px', fontWeight: 500 }}>See how it works and who qualifies</Link>
+              <a href="tel:2407166874" style={{ color: '#eaf3de', fontSize: '14px', fontWeight: 500 }}>Call us 24/7: 240.716.6874</a>
+            </div>
+          </div>
+          <div className="grid-2col" style={{ display: 'grid', gridTemplateColumns: 'repeat(2,1fr)', gap: '20px' }}>
             {[
-              { pill: 'Companion Care', h: 'Someone to be there', p: 'Loneliness is one of the biggest health risks for seniors. Our companions offer real conversation, shared meals, light errands, and the kind of consistent presence that keeps your loved one engaged — and not forgotten.' },
-              { pill: 'Personal Care', h: 'Help with daily life, done with dignity', p: 'Bathing, dressing, grooming, and getting around the house — our aides provide respectful, professional help with the things that matter most to your loved one\'s comfort and self-esteem, every single day.' },
-              { pill: 'Skilled Nursing', h: 'Hospital-quality care, at home', p: 'Our registered nurses manage medications, wound care, health monitoring, and complex medical needs — bringing the expertise of a clinical setting right into your loved one\'s home, where they\'re most comfortable.' },
-            ].map(({ pill, h, p }) => (
+              { pill: 'Companion Care', href: '/services/companion-care', h: 'Someone to be there', p: 'Loneliness is one of the biggest health risks for seniors. Our companions offer real conversation, shared meals, light errands, and the kind of consistent presence that keeps your loved one engaged — and not forgotten.' },
+              { pill: 'Personal Care', href: '/services/personal-care', h: 'Help with daily life, done with dignity', p: 'Bathing, dressing, grooming, and getting around the house — our aides provide respectful, professional help with the things that matter most to your loved one\'s comfort and self-esteem, every single day.' },
+              { pill: 'Skilled Nursing', href: '/services/skilled-nursing', h: 'Hospital-quality care, at home', p: 'Our registered nurses manage medications, wound care, health monitoring, and complex medical needs — bringing the expertise of a clinical setting right into your loved one\'s home, where they\'re most comfortable.' },
+              { pill: '24-Hour & Live-In Care', href: '/services/24-hour-care', h: 'No one is alone at night', p: 'When a few visits a week are not enough, a caregiver can be in the home day and night. Choose shifts, with someone always awake, or one live-in caregiver who sleeps in the home.' },
+            ].map(({ pill, href, h, p }) => (
               <div key={pill} className="card">
                 <span className="pill">{pill}</span>
                 <div style={{ fontSize: '17px', fontWeight: 500, color: 'var(--text)', marginBottom: '10px' }}>{h}</div>
-                <p style={{ fontSize: '14px', lineHeight: 1.7, color: 'var(--muted)' }}>{p}</p>
+                <p style={{ fontSize: '14px', lineHeight: 1.7, color: 'var(--muted)', marginBottom: '12px' }}>{p}</p>
+                <Link href={href} aria-label={`Learn more about ${pill}`} style={{ fontSize: '13px', fontWeight: 500, color: 'var(--g-bd)' }}>Learn more →</Link>
               </div>
             ))}
           </div>
@@ -151,7 +165,7 @@ export default function HomePage() {
             <p className="sec-label">Specialized care</p>
             <h2 className="sec-h">We&apos;re trained for the situations families worry about most</h2>
             <p className="sec-p" style={{ maxWidth: '580px', marginInline: 'auto' }}>
-              Our caregivers go through specialized training for memory loss, recovery after illness or surgery, and fall risk — the four areas where Maryland families need the most support.
+              Our caregivers go through specialized training for memory loss, recovery after illness or surgery, and fall risk. We also help people at home during and after cancer treatment.
             </p>
           </div>
           <div className="grid-2col" style={{ display: 'grid', gridTemplateColumns: 'repeat(2,1fr)', gap: '20px' }}>
@@ -160,8 +174,9 @@ export default function HomePage() {
               { n: '02', h: 'Post-Surgery Recovery', p: 'Coming home after surgery can be scary. We help your loved one heal safely — managing medications, supporting movement, watching for complications, and handling all the daily tasks so recovery can stay on track.', href: '/conditions/post-surgery', tag: 'Post-Hospital Discharge · Home Recovery' },
               { n: '03', h: 'Stroke Recovery Support', p: 'Recovery after a stroke is a long road that needs consistency and encouragement every day. We work alongside your family and medical team to help rebuild routines, support therapy exercises, and provide the steady presence that makes progress possible.', href: '/conditions/stroke', tag: 'Neurological Recovery · Rehab Support' },
               { n: '04', h: 'Fall Prevention', p: 'Falls are the leading cause of serious injury for seniors — and most of them happen at home. We assess your loved one\'s environment, build safer daily routines, and provide the attentive support that prevents falls before they happen.', href: '/conditions/fall-prevention', tag: 'Senior Safety · Mobility Support' },
+              { n: '05', h: 'Cancer Recovery Care', p: 'Chemotherapy, radiation and surgery can make ordinary days exhausting. A caregiver can help with meals, bathing, rides to appointments and rest, on treatment weeks or every day, while the oncology team looks after the medicine.', href: '/conditions/cancer-recovery', tag: 'During & After Treatment · Home Support' },
             ].map(({ n, h, p, href, tag }) => (
-              <div key={n} className="card" style={{ display: 'flex', gap: '20px', alignItems: 'flex-start' }}>
+              <div key={n} className="card" style={{ display: 'flex', gap: '20px', alignItems: 'flex-start', gridColumn: n === '05' ? '1 / -1' : undefined }}>
                 <div style={{ fontFamily: 'var(--font-lora),Georgia,serif', fontSize: '40px', fontWeight: 500, color: '#c0dd97', lineHeight: 1, flexShrink: 0, minWidth: '48px' }}>{n}</div>
                 <div>
                   <div style={{ fontSize: '16px', fontWeight: 500, color: 'var(--text)', marginBottom: '8px' }}>{h}</div>
