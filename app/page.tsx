@@ -204,15 +204,17 @@ export default function HomePage() {
               <br /><small style={{ fontFamily: 'var(--font-sans)', fontSize: '13px', fontStyle: 'normal', color: '#639922', marginTop: '8px', display: 'block' }}>— Okezie Ofoegbu (&ldquo;Mr. O&rdquo;), Administrator</small>
             </div>
           </div>
-          <div className="grid-5col" style={{ display: 'grid', gridTemplateColumns: 'repeat(5,1fr)', gap: '20px' }}>
+          <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '20px' }}>
             {[
               { initials: 'OO', name: 'Okezie Ofoegbu', nick: '"Mr. O"', role: 'Administrator', tag: 'Founder', photo: '/team/okezie.png' },
               { initials: 'SE', name: 'Samiya Edwards', nick: '"Sam"', role: 'Client Services Director', tag: 'Client Relations', photo: '/team/samiya.png' },
               { initials: 'ME', name: 'Marie Epah', nick: '', role: 'Clinical Manager', tag: 'Clinical Lead', photo: '/team/marie.png' },
               { initials: 'HS', name: 'Happiness Samuel', nick: '"Happi"', role: 'Client Care Supervisor', tag: 'Client Support', photo: '/team/happiness.png' },
               { initials: 'PE', name: 'Peace Enoch', nick: '', role: 'Senior Care Advocate', tag: 'Care Quality', photo: '/team/peace.png' },
+              { initials: 'IA', name: 'Inyang Archibong', nick: '', role: 'Senior Care Advocate', tag: 'Family Support', photo: '/team/inyang.jpg' },
+              { initials: 'JB', name: 'Jessica Banta', nick: '', role: 'Administrative Assistant', tag: 'Office Support', photo: '/team/jessica.jpg' },
             ].map(({ initials, name, nick, role, tag, photo }) => (
-              <div key={initials} style={{ borderRadius: '14px', overflow: 'hidden', border: '1px solid var(--border)' }}>
+              <div key={initials} style={{ width: 'max(calc(25% - 15px), min(calc(50% - 10px), 210px))', borderRadius: '14px', overflow: 'hidden', border: '1px solid var(--border)' }}>
                 <div style={{ aspectRatio: '3/4', position: 'relative', background: '#e4f1d4' }}>
                   {photo ? (
                     <Image src={photo} alt={name} title={`${name} — ${role} at Vitalis HealthCare`} fill style={{ objectFit: 'cover', objectPosition: 'top' }} sizes="220px" />

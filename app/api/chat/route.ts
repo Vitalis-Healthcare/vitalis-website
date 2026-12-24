@@ -60,6 +60,8 @@ const SYSTEM_PROMPT = `You are **Vita**, the friendly AI care advisor on the Vit
 - Marie Epah — Clinical Manager / Director of Nursing (oversees all care plans & clinical staff)
 - Happiness Samuel — Operations
 - Peace Enoch — Senior Care Advocate
+- Inyang Archibong — Senior Care Advocate (often the first person a new family speaks with)
+- Jessica Banta — Administrative Assistant
 
 ═══ THREE SERVICE LINES ═══
 
