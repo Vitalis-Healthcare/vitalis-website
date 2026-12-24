@@ -39,6 +39,7 @@ export default async function ServicePage({ params }: Props) {
     relatedServices, relatedConditions,
   } = svc
   const guides = getRelatedArticles(slug)
+  const lowerName = svc.lowerName ?? svc.shortName.toLowerCase()
 
   const schema = {
     '@context': 'https://schema.org',
@@ -157,9 +158,9 @@ export default async function ServicePage({ params }: Props) {
       <section className="sec sec-alt">
         <div className="inner-wide">
           <p className="sec-label">Is this right for your family?</p>
-          <h2 className="sec-h">Signs your loved one may need {svc.shortName.toLowerCase()}</h2>
+          <h2 className="sec-h">Signs your loved one may need {lowerName}</h2>
           <p className="sec-p" style={{ marginBottom: '28px' }}>
-            Families often wait longer than they should. Here are the situations where {svc.shortName.toLowerCase()} makes the clearest difference.
+            Families often wait longer than they should. Here are the situations where {lowerName} makes the clearest difference.
           </p>
           <div className="grid-3col" style={{ display: 'grid', gridTemplateColumns: 'repeat(3,1fr)', gap: '18px' }}>
             {whoNeedsIt.map(({ heading, body }) => (
@@ -177,7 +178,7 @@ export default async function ServicePage({ params }: Props) {
       <section className="sec" style={{ background: 'var(--g-lt)' }}>
         <div className="inner">
           <p className="sec-label">What&apos;s included</p>
-          <h2 className="sec-h">Everything covered under {svc.shortName.toLowerCase()}</h2>
+          <h2 className="sec-h">Everything covered under {lowerName}</h2>
           <div className="grid-2col" style={{ display: 'grid', gridTemplateColumns: 'repeat(2,1fr)', gap: '18px', marginTop: '28px' }}>
             {whatIncludes.map(({ heading, body }) => (
               <div key={heading} style={{ display: 'flex', gap: '16px', alignItems: 'flex-start', background: '#fff', borderRadius: '12px', border: '1px solid #c0dd97', padding: '22px' }}>
@@ -196,7 +197,7 @@ export default async function ServicePage({ params }: Props) {
       <section className="sec sec-alt">
         <div className="inner">
           <p className="sec-label">The Vitalis difference</p>
-          <h2 className="sec-h">How we deliver {svc.shortName.toLowerCase()}</h2>
+          <h2 className="sec-h">How we deliver {lowerName}</h2>
           <div className="grid-2col" style={{ display: 'grid', gridTemplateColumns: 'repeat(2,1fr)', gap: '18px', marginTop: '28px' }}>
             {howWeDeliver.map(({ heading, body }, i) => (
               <div key={heading} className="card-green" style={{ borderRadius: '12px' }}>
@@ -210,7 +211,7 @@ export default async function ServicePage({ params }: Props) {
       </section>
 
       {/* Testimonial */}
-      <section className="sec">
+      {testimonial && (<section className="sec">
         <div className="inner">
           <div className="testi-card" style={{ maxWidth: '680px', marginInline: 'auto' }}>
             <div className="stars">★★★★★</div>
@@ -222,7 +223,7 @@ export default async function ServicePage({ params }: Props) {
             </p>
           </div>
         </div>
-      </section>
+      </section>)}
 
       {/* FAQ */}
       <section className="sec sec-alt">
@@ -252,7 +253,7 @@ export default async function ServicePage({ params }: Props) {
       </section>
 
       <CTASection
-        heading={`Ready to talk about ${svc.shortName.toLowerCase()} for your family?`}
+        heading={`Ready to talk about ${lowerName} for your family?`}
         body="We'll listen to your situation, answer every question, and help you understand your options — at no cost and with no obligation. Most families feel relief just from having the conversation."
       />
 
@@ -291,7 +292,7 @@ export default async function ServicePage({ params }: Props) {
         <section className="sec sec-alt">
           <div className="inner">
             <p className="sec-label">Helpful reading</p>
-            <h2 className="sec-h">Guides on {svc.shortName.toLowerCase()}</h2>
+            <h2 className="sec-h">Guides on {lowerName}</h2>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', marginTop: '16px' }}>
               {guides.map(({ slug: gs, title }) => (
                 <a key={gs} href={`/blog/${gs}`} style={{ display: 'flex', alignItems: 'center', gap: '12px', background: '#fff', borderRadius: '10px', border: '1px solid #c0dd97', padding: '16px 18px', fontSize: '15px', fontWeight: 500, color: 'var(--text)', lineHeight: 1.5 }}>

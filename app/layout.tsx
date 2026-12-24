@@ -3,6 +3,7 @@ import { Lora } from 'next/font/google'
 import { DM_Sans } from 'next/font/google'
 import { GoogleAnalytics } from '@next/third-parties/google'
 import ChatWidget from '@/components/ChatWidget'
+import ClickTracking from '@/components/ClickTracking'
 import './globals.css'
 
 const lora = Lora({
@@ -56,6 +57,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body>
         {children}
         <ChatWidget />
+        <ClickTracking />
       </body>
       <GoogleAnalytics gaId="G-LPWTD5L870" />
     </html>

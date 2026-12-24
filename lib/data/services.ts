@@ -12,6 +12,7 @@ export interface ServiceData {
   slug: string
   name: string
   shortName: string
+  lowerName?: string // how the name reads mid-sentence, when lowercasing would be wrong
   metaTitle: string
   metaDescription: string
   badge: string
@@ -26,7 +27,7 @@ export interface ServiceData {
   whatIncludes: ServiceFeature[]
   howWeDeliver: ServiceFeature[]
   faqs: FAQ[]
-  testimonial: { name: string; location: string; quote: string }
+  testimonial?: { name: string; location: string; quote: string }
   relatedServices: { name: string; slug: string }[]
   relatedConditions: { name: string; slug: string }[]
 }
@@ -185,6 +186,112 @@ export const services: ServiceData[] = [
     ],
     relatedConditions: [
       { name: 'Post-Surgery Recovery', slug: 'post-surgery' },
+      { name: 'Stroke Recovery', slug: 'stroke' },
+    ],
+  },
+  {
+    slug: '24-hour-care',
+    name: '24-Hour and Live-In Care',
+    shortName: '24-Hour Care',
+    lowerName: '24-hour care',
+    metaTitle: '24-Hour Home Care & Live-In Care in Maryland | Vitalis HealthCare',
+    metaDescription: '24-hour home care and live-in care in Silver Spring and across Maryland. How each one works, who it suits and how to pay. Call us 24/7: 240.716.6874.',
+    badge: '24-Hour and Live-In Care · Maryland',
+    h1: '24-hour home care and live-in care in Maryland, so no one is alone at night.',
+    lead: 'There comes a point when a few visits a week are not enough. Perhaps your mother gets up at 3 a.m. and tries the front door, or your father cannot reach the bathroom without help. Round-the-clock care puts a caregiver in the home day and night, so your loved one can stay there safely.',
+    whatItIs: 'There are two ways to have someone in the home all the time. With 24-hour care, caregivers work in shifts and one is always awake. With live-in care, one caregiver stays in the home and sleeps there at night. The right choice depends mostly on how often your loved one needs help between bedtime and morning.',
+    heroImage: '/hero-personal-care.png',
+    heroImageAlt: 'A caregiver helping an older woman get dressed at home',
+    heroImagePosition: 'center 20%',
+    heroPrompt: null,
+    whoNeedsIt: [
+      { heading: 'Up several times a night', body: 'Trips to the bathroom in the dark are a common cause of falls. If this happens most nights, shifts with an awake caregiver are the safer choice.' },
+      { heading: 'Wandering or night-time confusion', body: 'Dementia often gets worse in the evening. Someone awake in the house can settle your loved one and keep the doors safe.' },
+      { heading: 'Just home from the hospital', body: 'The first days are the hardest. Some families book round-the-clock care for a week or two, then step down to daytime visits.' },
+      { heading: 'Living alone and no longer safe alone', body: 'When you find yourself phoning at bedtime and again at dawn, it may be time for someone to be there.' },
+      { heading: 'The family is exhausted', body: 'A husband, wife or daughter who has not slept properly for months needs help too. Night cover alone can make caring possible again.' },
+    ],
+    whatIncludes: [
+      { heading: 'Help with washing and dressing', body: 'Bathing, dressing, grooming and using the bathroom, at the pace your loved one prefers.' },
+      { heading: 'Safe movement, day and night', body: 'Someone alongside for getting in and out of bed, the stairs and the bathroom.' },
+      { heading: 'Meals and drinks', body: 'Cooking, sharing meals and noticing when someone stops eating or drinking well.' },
+      { heading: 'Medication reminders', body: 'A prompt at the right time, and a call to you if a dose is refused or missed.' },
+      { heading: 'Company', body: 'Conversation, music, a walk, a card game. Long days feel shorter with someone there.' },
+      { heading: 'Light housekeeping', body: 'Laundry, dishes, fresh sheets and clear floors.' },
+    ],
+    howWeDeliver: [
+      { heading: 'We ask about the nights first', body: 'How often does your loved one wake? Can they use a call bell? The answers tell us whether live-in care is enough or shifts are needed.' },
+      { heading: 'A small, regular team', body: 'One person cannot work every hour of the week. We build a small team so your loved one sees familiar faces.' },
+      { heading: 'A written handover', body: 'At each change of shift, caregivers pass on what was eaten, how the night went and anything new.' },
+      { heading: 'Regular review', body: 'We look at the plan with you as things change. If fewer hours would do, we will say so.' },
+    ],
+    faqs: [
+      { q: 'What is the difference between 24-hour care and live-in care?', a: 'In 24-hour care, caregivers work in shifts and someone is awake at all times. In live-in care, one caregiver stays in the home, has time off during the day and sleeps at night. Live-in care suits people who sleep through most nights.' },
+      { q: 'What does a live-in caregiver need from us?', a: 'A private place to sleep, access to the kitchen and bathroom, and agreed breaks each day. We go through this with you before anyone moves in.' },
+      { q: 'How much does 24-hour care cost in Maryland?', a: 'It depends on shifts or live-in, the level of help and how care is paid for. Call us at 240.716.6874 and we will give you a clear price before you decide.' },
+      { q: 'Will Medicaid pay for 24-hour care at home?', a: 'Maryland Medicaid programs approve a set number of hours based on an assessment, and that is often less than 24 hours a day. Some families use Medicaid hours and cover the rest themselves or with private care.' },
+      { q: 'Can we book round-the-clock care for only a short time?', a: 'Yes. Families often use it after surgery or while a family caregiver is away.' },
+    ],
+    relatedServices: [
+      { name: 'Personal Care', slug: 'personal-care' },
+      { name: 'Companion Care', slug: 'companion-care' },
+      { name: 'Medicaid Waiver Home Care', slug: 'medicaid-waiver' },
+    ],
+    relatedConditions: [
+      { name: 'Dementia & Memory Care', slug: 'dementia' },
+      { name: 'Cancer Recovery Care', slug: 'cancer-recovery' },
+    ],
+  },
+  {
+    slug: 'medicaid-waiver',
+    name: 'Medicaid Waiver Home Care',
+    shortName: 'Medicaid Waiver Home Care',
+    lowerName: 'Medicaid Waiver home care',
+    metaTitle: 'Maryland Medicaid Waiver Home Care: How It Works | Vitalis',
+    metaDescription: 'Vitalis accepts Maryland Medicaid home care programs: Community First Choice, CPAS and the Community Options Waiver. Who qualifies and how to apply. 240.716.6874.',
+    badge: 'Medicaid Waiver Home Care · Maryland',
+    h1: 'Home care paid for by Maryland Medicaid, explained in plain English.',
+    lead: 'If you have been told that Medicaid does not pay for help at home, please keep reading. In Maryland, several Medicaid programs do. They can pay for a caregiver to help your loved one bathe, dress, eat and move around at home. Most Vitalis clients use one of them.',
+    whatItIs: 'People often say "the Waiver" to mean any of three Maryland programs. Community First Choice (CFC) and Community Personal Assistance Services (CPAS) are part of regular Maryland Medicaid. The Community Options Waiver is a separate program with its own list of people waiting. All three help people live at home instead of in an institution.',
+    heroImage: '/hero-main.png',
+    heroImageAlt: 'A caregiver and an older woman looking through a photo album together',
+    heroImagePosition: 'center 20%',
+    heroPrompt: null,
+    whoNeedsIt: [
+      { heading: 'Already has full Maryland Medicaid', body: 'Community First Choice has no age limit. Your loved one must live in the community and need the level of care an institution would give.' },
+      { heading: 'Needs daily help, but not that much', body: 'Community Personal Assistance Services is also for people with full Medicaid. Its medical rules are different from those of Community First Choice. An assessment decides which program fits.' },
+      { heading: 'Income is too high for regular Medicaid', body: 'The Community Options Waiver, for people 18 and over, allows a monthly income of up to 300% of the SSI benefit and limited savings.' },
+      { heading: 'In a nursing facility and wants to go home', body: 'If Medicaid has paid for the stay for at least 30 days, your loved one may apply for the Community Options Waiver without waiting. Ask the facility social worker.' },
+      { heading: 'Turned down once already', body: 'If the Community Options Waiver says no because of income, Maryland points people to Increased Community Services. Ask about it before you give up.' },
+    ],
+    whatIncludes: [
+      { heading: 'Personal assistance', body: 'A caregiver to help with bathing, dressing, meals, using the bathroom and moving around. This is the part Vitalis provides.' },
+      { heading: 'A supports planner', body: 'A person who helps write the plan of service and request changes to it. The planner does not work for Vitalis.' },
+      { heading: 'Nurse monitoring', body: 'A nurse checks from time to time that the care is working.' },
+      { heading: 'Equipment and home changes', body: 'Community First Choice can also cover items such as a personal emergency response system, assistive technology and accessibility changes.' },
+      { heading: 'Home-delivered meals', body: 'Available under Community First Choice when they are in the approved plan.' },
+      { heading: 'Extra services in the Waiver', body: 'The Community Options Waiver adds services such as medical day care, assisted living and family training.' },
+    ],
+    howWeDeliver: [
+      { heading: 'Call Maryland Access Point', body: 'The number is 844-627-5465. Ask to apply for Community First Choice, and ask to be added to the Community Options Waiver Registry as well.' },
+      { heading: 'Have the assessment', body: 'Someone will visit to see what help is needed. Describe a bad day, not a good one, and have a family member present.' },
+      { heading: 'Choose your agency', body: 'Your supports planner will ask which agency you want. You can choose. Say "Vitalis Healthcare Services in Silver Spring."' },
+      { heading: 'Care begins', body: 'Once the plan is approved, we match a caregiver and agree a start date with you. You can call us at any point, even before you apply.' },
+    ],
+    faqs: [
+      { q: 'Does Vitalis accept the Maryland Medicaid Waiver?', a: 'Yes. We accept Community First Choice, Community Personal Assistance Services and the Community Options Waiver. Most of our clients are in one of these programs.' },
+      { q: 'What are the income and savings limits?', a: 'For the Community Options Waiver, the Maryland Department of Health says monthly income may not be more than 300% of the SSI benefit, and countable assets may not be more than $2,000 or $2,500 depending on the category. Community First Choice requires full Medicaid already. Limits change each year, so confirm with Maryland Access Point at 844-627-5465.' },
+      { q: 'Is there a waiting list?', a: 'There is one for the Community Options Waiver. You join a registry and are invited to apply when your turn comes. The state does not describe a waiting list for Community First Choice, so ask about that program first.' },
+      { q: 'Can a family member be the paid caregiver?', a: 'Sometimes. Maryland has rules on which relatives can be paid. Call us and we will explain how it works.' },
+      { q: 'Is this the same as home health?', a: 'No. Home health is short-term medical care, such as nursing or therapy, often after a hospital stay. The programs on this page pay for longer-term help with daily life. Vitalis provides the second kind.' },
+    ],
+    relatedServices: [
+      { name: 'Personal Care', slug: 'personal-care' },
+      { name: '24-Hour and Live-In Care', slug: '24-hour-care' },
+      { name: 'Companion Care', slug: 'companion-care' },
+    ],
+    relatedConditions: [
+      { name: 'Dementia & Memory Care', slug: 'dementia' },
       { name: 'Stroke Recovery', slug: 'stroke' },
     ],
   },

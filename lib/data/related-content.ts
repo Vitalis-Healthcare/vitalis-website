@@ -36,7 +36,22 @@ export const relatedArticles: Record<string, RelatedArticle[]> = {
     { slug: 'how-to-prevent-falls-in-your-home', title: 'How to Prevent Falls in Your Home' },
     { slug: 'staying-safe-at-home-tips-for-seniors-in-maryland', title: 'Staying Safe at Home: Tips for Seniors in Maryland' },
   ],
+  'cancer-recovery': [
+    { slug: 'caregiving-needs-for-recovering-cancer-patients', title: 'Caregiving Needs for Recovering Cancer Patients' },
+    { slug: 'the-importance-of-follow-up-care-after-hospital-discharge', title: 'The Importance of Follow-Up Care After Hospital Discharge' },
+    { slug: 'self-care-for-family-caregivers-finding-balance-and-support', title: 'Self-Care for Family Caregivers: Finding Balance and Support' },
+  ],
   // ---- Services ----
+  '24-hour-care': [
+    { slug: 'how-to-recognize-when-your-loved-one-needs-24-7-care', title: 'How to Recognize When Your Loved One Needs 24/7 Care' },
+    { slug: 'what-to-look-out-for-when-hiring-a-live-in-caregiver', title: 'What to Look Out for When Hiring a Live-In Caregiver' },
+    { slug: 'how-to-protect-the-elderly-in-winter', title: 'How to Protect the Elderly in Winter' },
+  ],
+  'medicaid-waiver': [
+    { slug: 'how-the-maryland-medicaid-waiver-works-for-in-home-care', title: 'How the Maryland Medicaid Waiver Works for In-Home Care' },
+    { slug: 'a-guide-to-medicaid-and-medicare-coverage-for-home-care-in-maryland', title: 'A Guide to Medicaid and Medicare Coverage for Home Care in Maryland' },
+    { slug: 'your-responsibilities-as-a-home-care-recipient', title: 'Your Responsibilities as a Home Care Recipient' },
+  ],
   'companion-care': [
     { slug: 'benefits-of-companion-care-for-the-elderly', title: 'Benefits of Companion Care for the Elderly' },
     { slug: 'how-to-keep-the-seniors-active-engaged-at-home', title: 'How to Keep Seniors Active & Engaged at Home' },
@@ -56,7 +71,13 @@ export const relatedServicesByCondition: Record<string, RelatedServiceLink[]> = 
   dementia: [
     { slug: 'companion-care', name: 'Companion Care' },
     { slug: 'personal-care', name: 'Personal Care' },
-    { slug: 'skilled-nursing', name: 'Skilled Nursing' },
+    { slug: '24-hour-care', name: '24-Hour and Live-In Care' },
+    { slug: 'medicaid-waiver', name: 'Medicaid Waiver Home Care' },
+  ],
+  'cancer-recovery': [
+    { slug: 'personal-care', name: 'Personal Care' },
+    { slug: 'companion-care', name: 'Companion Care' },
+    { slug: '24-hour-care', name: '24-Hour and Live-In Care' },
   ],
   'post-surgery': [
     { slug: 'skilled-nursing', name: 'Skilled Nursing' },
