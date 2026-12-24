@@ -115,7 +115,7 @@ export const services: ServiceData[] = [
     ],
     howWeDeliver: [
       { heading: 'Trained & certified home health aides', body: 'Every Vitalis personal care aide holds their Maryland HHA or CNA certification, has completed a full background check, and goes through our in-house training program before their first assignment.' },
-      { heading: 'Supervised by our Clinical Manager', body: 'Personal care at Vitalis is not just aide-to-client. Our Clinical Manager oversees every care plan, conducts supervisory visits, and is always available to address clinical concerns.' },
+      { heading: 'Supervised by our Clinical Manager', body: 'Personal care at Vitalis is not just aide-to-client. Our Clinical Manager oversees every care plan, conducts supervisory visits, and addresses clinical concerns.' },
       { heading: 'Customized care plan from day one', body: 'We build a written care plan for every client before the first visit — covering specific tasks, preferences, safety considerations, and the client\'s daily routine. Nothing is left to chance.' },
       { heading: 'Reliable, consistent scheduling', body: 'The same aide, the same days, the same routine. Consistency in personal care isn\'t just convenient — it builds the trust that makes the care work.' },
     ],
@@ -176,7 +176,7 @@ export const services: ServiceData[] = [
       { q: 'What\'s the difference between skilled nursing and personal care?', a: 'Skilled nursing covers clinical medical tasks that require a licensed RN — wound care, medication administration, IV therapy, health assessments. Personal care covers daily living assistance — bathing, dressing, mobility. Many clients receive both, and we coordinate them as a unified care team.' },
       { q: 'How frequently do your nurses visit?', a: 'Visit frequency depends entirely on clinical need and physician orders. Some clients need daily nursing visits; others need two or three per week. We build the schedule around the clinical requirements of the specific case.' },
       { q: 'Can your nurses work alongside home health agencies or hospital teams?', a: 'Yes. We regularly coordinate with home health agencies, hospital discharge teams, hospice providers, and specialist physicians. We believe the best outcomes come from integrated, communicative care teams.' },
-      { q: 'What happens if a client\'s condition changes between nursing visits?', a: 'Our nurses provide education to family members on what to watch for and when to call. We also have a 24/7 coordination line. If a family notices a concerning change, they can reach our team at any time — we will assess and escalate to the physician if needed.' },
+      { q: 'What happens if a client\'s condition changes between nursing visits?', a: 'Our nurses provide education to family members on what to watch for and when to call. If a family notices a concerning change, they can call us 24 hours a day, 7 days a week, and we will assess and escalate to the physician if needed. In an emergency, always call 911 first.' },
     ],
     testimonial: { name: 'S. McCoy', location: 'Montgomery County', quote: 'The nurse who cared for my mother after her surgery was exceptional. She caught a potential infection early, called the doctor herself, and prevented what could have been a serious setback. That\'s the difference professional nursing makes.' },
     relatedServices: [

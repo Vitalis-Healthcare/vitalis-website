@@ -15,7 +15,8 @@ export default function Footer() {
           <p style={{ fontSize: '12px', color: '#3b6d11', marginTop: '14px', lineHeight: 1.8 }}>
             8757 Georgia Avenue, Suite 440<br />
             Silver Spring, MD 20910<br />
-            team@vitalishealthcare.com · 240.716.6874
+            team@vitalishealthcare.com<br />
+            Call us 24/7: 240.716.6874
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginTop: '14px' }}>
             {['OHCQ #3879R', 'MDH Regulated', 'CareScout', 'BCHD'].map((b) => (

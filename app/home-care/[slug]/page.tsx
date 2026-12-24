@@ -41,7 +41,7 @@ export default async function LocationPage({ params }: Props) {
       ? { label: 'BCHD Recognized', value: county }
       : { label: 'County', value: county },
     { label: 'Payment', value: 'VA · Medicaid · LTC · Private Pay' },
-    { label: 'Available', value: '24 Hours · 7 Days' },
+    { label: 'Call Us', value: '24 Hours · 7 Days' },
   ]
 
   const schema = {
@@ -55,7 +55,7 @@ export default async function LocationPage({ params }: Props) {
         email: 'team@vitalishealthcare.com',
         address: { '@type': 'PostalAddress', streetAddress: '8757 Georgia Avenue, Suite 440', addressLocality: 'Silver Spring', addressRegion: 'MD', postalCode: '20910', addressCountry: 'US' },
         areaServed: [city, county, 'Maryland'],
-        openingHours: ['Mo-Fr 09:00-17:00', 'Sa 10:00-16:00'],
+        openingHours: 'Mo-Su 00:00-23:59',
         hasCredential: ['OHCQ License #3879R', 'Maryland Dept. of Health OHCQ License #3879R — RSA Level 3', 'CareScout Approved Provider'],
       },
       {
@@ -174,7 +174,7 @@ export default async function LocationPage({ params }: Props) {
             <div>
               <p className="sec-label">Common questions</p>
               <h2 className="sec-h">What {city} families ask us most</h2>
-              <p className="sec-p" style={{ marginBottom: '24px' }}>Every family&apos;s situation is different — and we&apos;re happy to answer questions specific to yours. Call or WhatsApp us any time. No obligation, no pressure.</p>
+              <p className="sec-p" style={{ marginBottom: '24px' }}>Every family&apos;s situation is different — and we&apos;re happy to answer questions specific to yours. Call us 24 hours a day, 7 days a week, or send us a WhatsApp message. No obligation, no pressure.</p>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '12px' }}>
                 <a href="tel:2407166874" className="btn-primary" style={{ maxWidth: '240px', textAlign: 'center' }}>Call 240.716.6874</a>
                 <a href="https://wa.me/12027796027" className="btn-wa" style={{ maxWidth: '240px' }}>WhatsApp Us</a>

@@ -5,7 +5,7 @@ import Footer from '@/components/Footer'
 
 export const metadata: Metadata = {
   title: { absolute: 'Contact Vitalis HealthCare | Silver Spring, MD | 240.716.6874' },
-  description: 'Contact Vitalis HealthCare Services in Silver Spring, MD. Request home care, reach our team, or connect with us as a referral source. Call 240.716.6874 or WhatsApp us anytime.',
+  description: 'Contact Vitalis HealthCare Services in Silver Spring, MD. Request home care, reach our team, or connect with us as a referral source. Call 240.716.6874, 24 hours a day, 7 days a week.',
   alternates: { canonical: '/contact' },  openGraph: {
     title: 'Contact Vitalis HealthCare Services',
     description: 'Three ways to reach us — families, existing clients, and referral sources. We respond the same day.',
@@ -29,7 +29,7 @@ const schema = {
       addressRegion: 'MD',
       postalCode: '20910',
     },
-    openingHours: ['Mo-Fr 09:00-17:00', 'Sa 10:00-16:00'],
+    openingHours: 'Mo-Su 00:00-23:59',
   },
 }
 
@@ -46,12 +46,12 @@ export default function ContactPage() {
       {/* Hero */}
       <section className="hero-lp">
         <div className="hero-lp-inner">
-          <div className="lp-badge"><span className="bdot" />Silver Spring, MD · Available 24/7</div>
+          <div className="lp-badge"><span className="bdot" />Silver Spring, MD · Call Us 24/7</div>
           <h1 style={{ fontFamily: 'var(--font-lora),Georgia,serif', fontSize: '42px', fontWeight: 500, lineHeight: 1.2, color: 'var(--text)', marginBottom: '18px' }}>
             We&apos;re here. <em style={{ fontStyle: 'italic', color: 'var(--g-bd)' }}>Tell us how we can help.</em>
           </h1>
           <p style={{ fontSize: '16px', lineHeight: 1.8, color: 'var(--muted)', maxWidth: '600px' }}>
-            Whether you&apos;re a family looking for care, an existing client with a question, or a referral source wanting to connect — we respond the same day. No call center. No runaround. Real people who know what they&apos;re talking about.
+            Whether you&apos;re a family looking for care, an existing client with a question, or a referral source wanting to connect — we respond the same day. Call us 24 hours a day, 7 days a week.
           </p>
         </div>
       </section>
@@ -203,12 +203,12 @@ export default function ContactPage() {
 
             <div>
               <p className="sec-label">When we&apos;re available</p>
-              <h2 className="sec-h">Office hours</h2>
+              <h2 className="sec-h">Call us 24/7</h2>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '0', marginTop: '8px', border: '1px solid var(--border)', borderRadius: '12px', overflow: 'hidden' }}>
                 {[
-                  { day: 'Monday – Friday', hours: '9:00 AM – 5:00 PM', open: true },
-                  { day: 'Saturday', hours: '10:00 AM – 4:00 PM', open: true },
-                  { day: 'Sunday', hours: 'Closed', open: false },
+                  { day: 'Phone', hours: '24 hours, 7 days a week', open: true },
+                  { day: 'Office visits, Monday – Friday', hours: '9:00 AM – 5:00 PM', open: true },
+                  { day: 'Office visits, Saturday', hours: 'By appointment', open: true },
                 ].map(({ day, hours, open }, i) => (
                   <div key={day} style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '14px 20px', background: i % 2 === 0 ? '#fff' : '#fafaf8', borderBottom: i < 2 ? '1px solid var(--border)' : 'none' }}>
                     <span style={{ fontSize: '14px', fontWeight: 500, color: 'var(--text)' }}>{day}</span>
@@ -217,9 +217,9 @@ export default function ContactPage() {
                 ))}
               </div>
               <div style={{ marginTop: '16px', background: 'var(--g-lt)', borderRadius: '10px', border: '1px solid #c0dd97', padding: '14px 18px' }}>
-                <div style={{ fontSize: '13px', fontWeight: 500, color: 'var(--g-bd)', marginBottom: '4px' }}>🕐 Care coordination — 24 hours, 7 days</div>
+                <div style={{ fontSize: '13px', fontWeight: 500, color: 'var(--g-bd)', marginBottom: '4px' }}>🕐 Calling after hours</div>
                 <p style={{ fontSize: '13px', color: 'var(--muted)', lineHeight: 1.6 }}>
-                  For urgent care needs outside office hours, call or WhatsApp us. Our on-call coordination team is always available.
+                  Outside office hours, a team member or our phone assistant will take your call, and urgent matters are passed to our team. In a medical emergency, call 911 first.
                 </p>
               </div>
             </div>

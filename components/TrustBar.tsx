@@ -13,7 +13,7 @@ const defaultItems: TrustItem[] = [
   { label: 'Network', value: 'CareScout Approved' },
   { label: 'Contract', value: 'BCHD · Montgomery County' },
   { label: 'Payment', value: 'VA · Medicaid · LTC · Private Pay' },
-  { label: 'Available', value: '24 Hours · 7 Days' },
+  { label: 'Call Us', value: '24 Hours · 7 Days' },
 ]
 
 export default function TrustBar({ items = defaultItems }: TrustBarProps) {
