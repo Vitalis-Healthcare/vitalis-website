@@ -61,7 +61,7 @@ export default function HomePage() {
             </a>
           </div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
-            {['MDH OHCQ Licensed #3879R', 'Maryland Dept. of Health Regulated', 'VA & Medicaid Accepted', 'CareScout Approved', 'BCHD Contracted', 'Available 24/7'].map((c) => (
+            {['MDH OHCQ Licensed #3879R', 'Maryland Dept. of Health Regulated', 'VA & Medicaid Accepted', 'CareScout Approved', 'BCHD Contracted', 'Call Us 24/7'].map((c) => (
               <span key={c} className="chip"><span className="cdot" />{c}</span>
             ))}
           </div>
@@ -264,7 +264,7 @@ export default function HomePage() {
             <div>
               <p className="sec-label">Common questions</p>
               <h2 className="sec-h">You have questions. We have honest answers.</h2>
-              <p className="sec-p" style={{ marginTop: '14px' }}>If you don&apos;t see what you&apos;re looking for, just call us. Our team is available every day and will take the time to help you understand your options.</p>
+              <p className="sec-p" style={{ marginTop: '14px' }}>If you don&apos;t see what you&apos;re looking for, just call us, 24 hours a day, 7 days a week. We will take the time to help you understand your options.</p>
               <div style={{ marginTop: '28px', display: 'flex', flexDirection: 'column', gap: '12px' }}>
                 <a href="tel:2407166874" className="btn-primary" style={{ maxWidth: '260px', textAlign: 'center' }}>Call 240.716.6874</a>
                 <a href="https://wa.me/12027796027" className="btn-wa" style={{ maxWidth: '260px' }}>WhatsApp Us</a>

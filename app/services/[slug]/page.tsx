@@ -105,7 +105,7 @@ export default async function ServicePage({ params }: Props) {
               </a>
             </div>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
-              {['MDH OHCQ Licensed #3879R', 'RN Supervised', 'VA & Medicaid Accepted', '24/7 Available'].map((c) => (
+              {['MDH OHCQ Licensed #3879R', 'RN Supervised', 'VA & Medicaid Accepted', 'Call Us 24/7'].map((c) => (
                 <span key={c} className="chip"><span className="cdot" />{c}</span>
               ))}
             </div>

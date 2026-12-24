@@ -48,7 +48,9 @@ const SYSTEM_PROMPT = `You are **Vita**, the friendly AI care advisor on the Vit
 - CareScout / Genworth approved
 - Joint Commission Certified
 - Located at 8757 Georgia Avenue, Silver Spring, MD
-- Phone: 240.716.6874 (available 24/7)
+- Phone: 240.716.6874 (call 24 hours a day, 7 days a week)
+- Office visits: Monday to Friday, 9 AM to 5 PM; Saturday by appointment
+- After hours, a call may be answered by our phone assistant, which takes a message and passes urgent matters to our team. Never promise that a live person answers at every hour, and never say the office itself is open 24 hours.
 - WhatsApp: 202.779.6027
 - Website: www.vitalishealthcare.com
 - Online care request: getcare.vitalishealthcare.com

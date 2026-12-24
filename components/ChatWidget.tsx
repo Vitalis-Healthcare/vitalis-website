@@ -137,7 +137,7 @@ export default function ChatWidget() {
     } catch {
       setMsgs((prev) => [
         ...prev,
-        { role: 'assistant', content: 'I\'m having trouble connecting right now. You can reach our team directly at 240.716.6874 — we\'re available 24/7.' },
+        { role: 'assistant', content: 'I\'m having trouble connecting right now. Please call us at 240.716.6874, 24 hours a day, 7 days a week.' },
       ])
     } finally {
       setLoading(false)

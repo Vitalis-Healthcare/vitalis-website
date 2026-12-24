@@ -120,7 +120,7 @@ export const conditions: ConditionData[] = [
     slug: 'fall-prevention',
     name: 'Fall Prevention for Seniors',
     metaTitle: 'Senior Fall Prevention Home Care in Silver Spring & Montgomery County, MD | Vitalis',
-    metaDescription: 'Senior fall prevention home care in Silver Spring, Rockville & Montgomery County, MD. In-home safety assessment, trained caregivers, 24/7 support. Call 240.716.6874.',
+    metaDescription: 'Senior fall prevention home care in Silver Spring, Rockville & Montgomery County, MD. In-home safety assessment, trained caregivers. Call us 24/7 at 240.716.6874.',
     badge: 'Fall Prevention · Silver Spring, MD · Montgomery County',
     h1: 'Keeping seniors safe at home in Maryland — before a fall changes everything.',
     lead: 'Falls are the number one cause of serious injury for adults over 65 — and most of them happen at home, in familiar places, during routine moments. A fall can end independence in an instant. At Vitalis HealthCare, we take fall prevention seriously: not just with tips, but with trained caregivers who are physically present to make sure your loved one moves safely every single day.',
