@@ -1,3 +1,4 @@
+import { Q, type SurveyQuote } from './survey-quotes'
 export interface FAQ { q: string; a: string }
 
 export interface ConditionData {
@@ -12,7 +13,7 @@ export interface ConditionData {
   signs: { heading: string; body: string }[]
   howWeHelp: { heading: string; body: string }[]
   faqs: FAQ[]
-  testimonial?: { name: string; location: string; quote: string }
+  testimonial?: SurveyQuote
   relatedConditions: { name: string; slug: string }[]
 }
 
@@ -50,7 +51,7 @@ export const conditions: ConditionData[] = [
       { q: 'What should we have ready for the first visit?', a: 'A short list helps: usual wake and sleep times, favorite foods and music, names of close family, things that upset them, and what calms them down. The caregiver will use it from the first day.' },
       { q: 'What if my family member refuses help?', a: 'Resistance to care is very common in dementia. Our caregivers are trained in gentle, non-confrontational approaches that build trust over time. We work patiently with your loved one — and with you.' },
     ],
-    testimonial: { name: 'E. Adaku', location: 'Silver Spring, MD', quote: 'When our situation became complex, Vitalis stepped in with real understanding and professionalism. They didn\'t just send a caregiver — they sent the right person. Our family finally feels like we can breathe again.' },
+    testimonial: Q.wordSearches,
     relatedConditions: [{ name: 'Post-Surgery Recovery', slug: 'post-surgery' }, { name: 'Stroke Recovery', slug: 'stroke' }, { name: 'Fall Prevention', slug: 'fall-prevention' }],
   },
   {
@@ -83,7 +84,6 @@ export const conditions: ConditionData[] = [
       { q: 'How long does post-surgery care typically last?', a: 'It varies by procedure and individual recovery. Some clients need intensive support for 2–4 weeks. Others benefit from more moderate help for 1–3 months. We reassess regularly and adjust care as your loved one improves.' },
       { q: 'Can your nurses communicate with my loved one\'s surgeon?', a: 'Yes. Our clinical team can coordinate with your surgeon\'s office and any rehab or physical therapy providers. We believe good recovery care is collaborative.' },
     ],
-    testimonial: { name: 'S. McCoy', location: 'Montgomery County', quote: 'After my mother\'s surgery we didn\'t know what we were doing. Vitalis stepped in, took charge of the routine, and gave us all peace of mind. She recovered faster than her surgeon expected. Professional home care made all the difference.' },
     relatedConditions: [{ name: 'Stroke Recovery', slug: 'stroke' }, { name: 'Dementia Care', slug: 'dementia' }, { name: 'Fall Prevention', slug: 'fall-prevention' }],
   },
   {
@@ -116,7 +116,6 @@ export const conditions: ConditionData[] = [
       { q: 'Does Maryland Medicaid cover home care for stroke survivors?', a: 'Depending on eligibility, the Maryland Medicaid Waiver program may cover home care for stroke survivors. VA benefits may also apply for veteran stroke survivors. We\'ll help you explore all options.' },
       { q: 'What if my loved one is depressed or resistant to help after their stroke?', a: 'This is very common. Our caregivers are experienced with the emotional side of stroke recovery — they\'re patient, encouraging, and skilled at building trust with clients who are frustrated or withdrawn.' },
     ],
-    testimonial: { name: 'B. Sampson', location: 'Montgomery County', quote: 'After my husband\'s stroke I was completely overwhelmed. The Vitalis team came in and it felt like a family — they genuinely cared. His recovery has been remarkable. I don\'t know how we would have managed without them.' },
     relatedConditions: [{ name: 'Dementia Care', slug: 'dementia' }, { name: 'Post-Surgery Recovery', slug: 'post-surgery' }, { name: 'Fall Prevention', slug: 'fall-prevention' }],
   },
   {
@@ -149,7 +148,6 @@ export const conditions: ConditionData[] = [
       { q: 'Do fall prevention services work with physical therapy?', a: 'Yes — and they work best together. If your loved one is working with a physical therapist on balance and strength, our caregivers reinforce those exercises daily between formal sessions.' },
       { q: 'What if my loved one refuses help because they don\'t want to feel dependent?', a: 'This is one of the most common challenges we face — and our caregivers are very good at navigating it. We introduce support gradually, build trust, and frame our role as partnership rather than supervision.' },
     ],
-    testimonial: { name: 'A. Ayala', location: 'Montgomery County', quote: 'My client was afraid to move around her own home after a fall. Within weeks of consistent Vitalis care she was more confident and more active than she had been in years. She told me she felt like herself again. That\'s why I do this work.' },
     relatedConditions: [{ name: 'Dementia Care', slug: 'dementia' }, { name: 'Stroke Recovery', slug: 'stroke' }, { name: 'Post-Surgery Recovery', slug: 'post-surgery' }],
   },
   {
