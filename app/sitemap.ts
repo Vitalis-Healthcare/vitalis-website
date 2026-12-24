@@ -2,14 +2,16 @@ import { MetadataRoute } from 'next'
 import { locations } from '@/lib/data/locations'
 import { conditions } from '@/lib/data/conditions'
 import { services } from '@/lib/data/services'
-import { getPostSlugs } from '@/lib/blog'
+import { getPostSlugs, getPostDate } from '@/lib/blog'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const base = 'https://www.vitalishealthcare.com'
-  const now = new Date()
+  // Change this date only when the main pages really change.
+  const now = new Date('2026-12-24')
 
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: base, lastModified: now, changeFrequency: 'weekly', priority: 1.0 },
+    { url: `${base}/home-care`, lastModified: now, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${base}/about`, lastModified: now, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${base}/contact`, lastModified: now, changeFrequency: 'monthly', priority: 0.8 },
     { url: `${base}/blog`, lastModified: now, changeFrequency: 'weekly', priority: 0.8 },
@@ -41,7 +43,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const blogSlugs = getPostSlugs()
   const blogRoutes: MetadataRoute.Sitemap = blogSlugs.map((slug) => ({
     url: `${base}/blog/${slug}`,
-    lastModified: now,
+    lastModified: getPostDate(slug),
     changeFrequency: 'monthly',
     priority: 0.7,
   }))

@@ -31,6 +31,13 @@ export function getPostSlugs(): string[] {
     .map((f) => f.replace(/\.md$/, ''))
 }
 
+// Real publish dates for the sitemap, so Google can tell what actually changed.
+export function getPostDate(slug: string): Date | undefined {
+  const { data } = matter(fs.readFileSync(path.join(contentDir, `${slug}.md`), 'utf8'))
+  const d = data.date ? new Date(data.date) : undefined
+  return d && !Number.isNaN(d.getTime()) ? d : undefined
+}
+
 export async function getPost(slug: string): Promise<Post | null> {
   const filePath = path.join(contentDir, `${slug}.md`)
   if (!fs.existsSync(filePath)) return null

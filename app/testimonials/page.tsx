@@ -139,7 +139,7 @@ export default function TestimonialsPage() {
       <section style={{ background: 'linear-gradient(135deg,#f0f7e8 0%,#e4f1d4 100%)', padding: '64px 48px 56px' }}>
         <div style={{ maxWidth: '760px', margin: '0 auto', textAlign: 'center' }}>
           <div className="lp-badge" style={{ marginBottom: '16px', display: 'inline-flex' }}>
-            <span className="bdot" />4.4 Stars · 9 Google Reviews · 3× Best of Home Care
+            <span className="bdot" />4.5 Stars · 10 Google Reviews · 3× Best of Home Care
           </div>
           <h1 style={{ fontFamily: 'var(--font-lora),Georgia,serif', fontSize: '42px', fontWeight: 500, lineHeight: 1.2, color: 'var(--text)', marginBottom: '16px' }}>
             What families and caregivers say about Vitalis
@@ -159,7 +159,7 @@ export default function TestimonialsPage() {
             { n: '4.4★', label: 'Google Rating' },
             { n: '9', label: 'Google Reviews' },
             { n: '3×', label: 'Best of Home Care Award' },
-            { n: '250+', label: 'Clients Served' },
+            { n: '550+', label: 'Clients Served Since 2015' },
           ].map(({ n, label }) => (
             <div key={label}>
               <div style={{ fontFamily: 'var(--font-lora),Georgia,serif', fontSize: '32px', fontWeight: 500, color: '#c0dd97', lineHeight: 1 }}>{n}</div>

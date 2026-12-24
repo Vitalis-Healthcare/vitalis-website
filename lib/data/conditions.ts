@@ -12,7 +12,7 @@ export interface ConditionData {
   signs: { heading: string; body: string }[]
   howWeHelp: { heading: string; body: string }[]
   faqs: FAQ[]
-  testimonial: { name: string; location: string; quote: string }
+  testimonial?: { name: string; location: string; quote: string }
   relatedConditions: { name: string; slug: string }[]
 }
 
@@ -20,10 +20,10 @@ export const conditions: ConditionData[] = [
   {
     slug: 'dementia',
     name: 'Dementia & Memory Care',
-    metaTitle: 'Dementia Care & Memory Care at Home | Silver Spring, MD | Vitalis HealthCare',
-    metaDescription: 'Specialized dementia & memory care at home in Silver Spring and Montgomery County, MD. Trained caregivers, RN supervision, Medicaid & VA accepted. Call 240.716.6874.',
-    badge: 'Memory Care · Silver Spring, MD · Montgomery County',
-    h1: 'Dementia care at home in Silver Spring, MD — for families navigating memory loss together.',
+    metaTitle: 'Dementia Care at Home in Silver Spring & Maryland | Vitalis HealthCare',
+    metaDescription: 'Dementia and memory care at home in Silver Spring and across Maryland. Calm, consistent caregivers, evening and overnight help, Medicaid accepted. Call us 24/7: 240.716.6874.',
+    badge: 'Dementia Care at Home · Silver Spring, MD · Maryland',
+    h1: 'Dementia care at home in Silver Spring and across Maryland, for families facing memory loss together.',
     lead: 'When a parent or spouse is living with dementia or Alzheimer\'s, every day brings new challenges — and new decisions. At Vitalis HealthCare, we support families through every stage of memory loss, with trained caregivers who understand that this is not just a medical condition. It\'s a shift in someone\'s whole world.',
     whatItIs: 'Dementia is not simply forgetfulness. It changes how a person experiences time, recognizes familiar faces, communicates, and moves through daily life. Our caregivers are trained to meet people where they are — not where we think they should be — with patience, consistency, and genuine warmth.',
     signs: [
@@ -38,13 +38,16 @@ export const conditions: ConditionData[] = [
       { heading: 'Safe home environment', body: 'We identify fall risks, manage wandering safety, and make sure your loved one\'s environment is as secure and familiar as possible.' },
       { heading: 'Meaningful engagement', body: 'We don\'t just supervise — we engage. Music, reminiscence, gentle activity, and real conversation all support cognitive wellbeing.' },
       { heading: 'Family coordination', body: 'We keep you informed and involved. Your case manager connects regularly so you\'re never left wondering how things are going.' },
-      { heading: 'RN oversight on every case', body: 'Our Clinical Manager reviews all memory care cases. You have clinical expertise watching over your loved one\'s care at all times.' },
+      { heading: 'RN oversight on every case', body: 'Our Clinical Manager reviews all memory care cases and guides the caregivers as needs change.' },
     ],
     faqs: [
       { q: 'What stage of dementia do you support?', a: 'We support all stages — from early-stage mild cognitive impairment through moderate and advanced dementia. The level of care adjusts as needs change over time.' },
       { q: 'How do you train caregivers for dementia?', a: 'Our caregivers receive specialized training in dementia communication, behavioral responses, redirection techniques, and safety protocols. Our Clinical Manager provides ongoing supervision and guidance.' },
       { q: 'Can a caregiver help with sundowning and nighttime confusion?', a: 'Yes. We can arrange evening and overnight care specifically to manage the increased confusion and agitation many people with dementia experience in the later hours.' },
-      { q: 'Does Maryland Medicaid cover dementia home care?', a: 'The Maryland Medicaid Waiver program may cover home care services for qualifying individuals with dementia. We can help you understand eligibility and navigate the process.' },
+      { q: 'Does Maryland Medicaid cover dementia home care?', a: 'It can, for people who qualify. Community First Choice and the Community Options Waiver both pay for personal assistance at home. Call Maryland Access Point at 844-627-5465 to apply, and see our Medicaid Waiver page for how each program works.' },
+      { q: 'When is it time for 24-hour dementia care?', a: 'Common signs are wandering, getting up several times a night, leaving the stove on, or falls when nobody is there. If any of these is happening, call us. We can start with nights only and add hours if they are needed.' },
+      { q: 'Can someone with dementia stay at home, or is a facility better?', a: 'Many people stay at home for years with the right help. A facility may be safer when two people are needed for every move, or when the home cannot be made secure. We will give you our honest view, even if the answer is not home care.' },
+      { q: 'What should we have ready for the first visit?', a: 'A short list helps: usual wake and sleep times, favorite foods and music, names of close family, things that upset them, and what calms them down. The caregiver will use it from the first day.' },
       { q: 'What if my family member refuses help?', a: 'Resistance to care is very common in dementia. Our caregivers are trained in gentle, non-confrontational approaches that build trust over time. We work patiently with your loved one — and with you.' },
     ],
     testimonial: { name: 'E. Adaku', location: 'Silver Spring, MD', quote: 'When our situation became complex, Vitalis stepped in with real understanding and professionalism. They didn\'t just send a caregiver — they sent the right person. Our family finally feels like we can breathe again.' },
@@ -148,6 +151,38 @@ export const conditions: ConditionData[] = [
     ],
     testimonial: { name: 'A. Ayala', location: 'Montgomery County', quote: 'My client was afraid to move around her own home after a fall. Within weeks of consistent Vitalis care she was more confident and more active than she had been in years. She told me she felt like herself again. That\'s why I do this work.' },
     relatedConditions: [{ name: 'Dementia Care', slug: 'dementia' }, { name: 'Stroke Recovery', slug: 'stroke' }, { name: 'Post-Surgery Recovery', slug: 'post-surgery' }],
+  },
+  {
+    slug: 'cancer-recovery',
+    name: 'Cancer Recovery Care',
+    metaTitle: 'Cancer Recovery Care at Home in Maryland | Vitalis HealthCare',
+    metaDescription: 'Help at home during and after cancer treatment in Silver Spring and across Maryland: meals, bathing, rides, rest and company. Call us 24/7: 240.716.6874.',
+    badge: 'Cancer Recovery Care · Silver Spring, MD · Maryland',
+    h1: 'Help at home during and after cancer treatment, for the days when everything is too much.',
+    lead: 'Treatment takes over the calendar. There are infusions, scans and early starts, and then the days afterward when getting to the kitchen feels like a long walk. A caregiver cannot take that away, but can carry the ordinary jobs, so your loved one can put what energy they have into getting better.',
+    whatItIs: 'Cancer recovery care is practical help at home during chemotherapy or radiation, after surgery, or in the months when treatment has ended but strength has not come back. It is not medical treatment, and it does not replace the oncology team. It fills the hours between appointments.',
+    signs: [
+      { heading: 'Tired in a way that rest does not fix', body: 'Fatigue is one of the most common effects of cancer treatment. Cooking, showering and laundry may all be too much on the same day.' },
+      { heading: 'Eating very little', body: 'Smells, sore mouths and nausea put people off food. Small meals, made and offered at the right moment, are easier to manage.' },
+      { heading: 'Unsteady on their feet', body: 'Weakness, numb feet and some medicines raise the risk of a fall, especially in the shower and on the stairs.' },
+      { heading: 'Living alone during treatment', body: 'The evening after an infusion is not a good time to be alone in the house.' },
+      { heading: 'The family is stretched', body: 'If a husband, wife or daughter is doing it all and still working, regular help lets them rest and simply be family.' },
+    ],
+    howWeHelp: [
+      { heading: 'Treatment days', body: 'A caregiver can go with your loved one, bring them home, make something light to eat and stay for the evening.' },
+      { heading: 'Washing, dressing and comfort', body: 'Gentle help with bathing and dressing, with care around ports, dressings and sore skin as the medical team has instructed.' },
+      { heading: 'A clean home and clean hands', body: 'Chemotherapy can make infections more dangerous. Our caregivers wash their hands, keep the kitchen and bathroom clean, and do not come to work ill.' },
+      { heading: 'Watching and telling you', body: 'We write down what was eaten, how your loved one slept and anything new, and we call you. The CDC advises people on chemotherapy to call their doctor right away if they have a temperature of 100.4°F or higher.' },
+      { heading: 'Company', body: 'Some days that means talking. On others it means a quiet film and someone in the next chair.' },
+    ],
+    faqs: [
+      { q: 'What can a caregiver do for someone having chemotherapy?', a: 'A caregiver can help with meals, bathing, rest, laundry, rides and reminders, and let the family know when something changes. Medical decisions and treatment stay with the oncology team.' },
+      { q: 'Can we have care only on treatment weeks?', a: 'Yes. Many people need more help in the days after each infusion and less in between. Send us the treatment calendar and we will plan around it.' },
+      { q: 'Do you help after cancer surgery?', a: 'Yes. We help with moving around safely, washing, dressing, meals and follow-up visits. Tell us what the surgeon has said about lifting and activity.' },
+      { q: 'Does insurance pay for this kind of help?', a: 'Health insurance usually does not pay for ongoing help with daily life. Long-term care insurance may, and Maryland Medicaid programs can for people who qualify. Many families pay privately for a few weeks.' },
+      { q: 'What if treatment is no longer working?', a: 'We can stay. Our caregivers can support someone at home alongside a hospice team, helping with comfort, washing and company, and giving the family time to rest.' },
+    ],
+    relatedConditions: [{ name: 'Post-Surgery Recovery', slug: 'post-surgery' }, { name: 'Fall Prevention', slug: 'fall-prevention' }, { name: 'Dementia Care', slug: 'dementia' }],
   },
 ]
 

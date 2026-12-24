@@ -6,8 +6,8 @@ import Footer from '@/components/Footer'
 import CTASection from '@/components/CTASection'
 
 export const metadata: Metadata = {
-  title: { absolute: 'About Vitalis HealthCare — Trusted Maryland Home Care Since 2014' },
-  description: 'Vitalis HealthCare was founded in 2014 in honor of the caregivers who cared for our founder\'s mother like family. Meet the Maryland home care team families trust. Call 240.716.6874.',
+  title: { absolute: 'About Vitalis HealthCare — Trusted Maryland Home Care Since 2015' },
+  description: 'Vitalis HealthCare was founded in 2015 in honor of the caregivers who cared for our founder\'s mother like family. Meet the Maryland home care team families trust. Call 240.716.6874.',
   alternates: { canonical: '/about' },  openGraph: {
     title: 'About Vitalis HealthCare Services',
     description: 'Founded in honor of the caregivers who cared for our founder\'s mother as if she were their own family. Meet the team behind Vitalis.',
@@ -19,11 +19,12 @@ const schema = {
   '@type': 'AboutPage',
   name: 'About Vitalis HealthCare Services',
   url: 'https://www.vitalishealthcare.com/about',
-  description: 'Vitalis HealthCare Services is a family-owned, Maryland-licensed home care agency founded in 2014 in Silver Spring, MD.',
+  description: 'Vitalis HealthCare Services is a family-owned, Maryland-licensed home care agency founded in 2015 in Silver Spring, MD.',
   alternates: { canonical: '/about' },  mainEntity: {
-    '@type': 'HomeAndConstructionBusiness',
+    '@type': 'LocalBusiness',
+    '@id': 'https://www.vitalishealthcare.com/#business',
     name: 'Vitalis HealthCare Services',
-    foundingDate: '2014',
+    foundingDate: '2015',
     founder: { '@type': 'Person', name: 'Okezie Ofoegbu' },
     address: {
       '@type': 'PostalAddress',
@@ -37,7 +38,7 @@ const schema = {
 
 const stats = [
   { n: '10+', l: 'Years serving Maryland families' },
-  { n: '250+', l: 'Clients cared for since founding' },
+  { n: '550+', l: 'Clients cared for since 2015' },
   { n: '200+', l: 'Active trained caregivers' },
   { n: '5,000+', l: 'Hours of care delivered monthly' },
   { n: '3×', l: 'Best of Home Care Employer of Choice\n2022 · 2023 · 2024' },
@@ -52,7 +53,7 @@ const team = [
     role: 'Administrator & Founder',
     tag: 'Founder',
     photo: '/team/okezie.png',
-    bio: `Okezie founded Vitalis HealthCare in 2014, one year after losing his mother — in honor of the caregivers who cared for her not as a patient, but as family. That experience became the mission. Under his leadership, Vitalis has grown to serve over 500 clients, employs more than 200 caregivers, and delivers nearly 5,000 hours of care every month across Maryland.
+    bio: `Okezie founded Vitalis HealthCare in 2015, after losing his mother — in honor of the caregivers who cared for her not as a patient, but as family. That experience became the mission. Under his leadership, Vitalis has grown to serve over 550 clients, employs more than 200 caregivers, and delivers nearly 5,000 hours of care every month across Maryland.
 
 Before founding Vitalis, Okezie served as Vice President at Emerging Capital Partners, a $1.8 billion private equity firm focused on African development, where he led over $300 million in healthcare and infrastructure investments. He holds an MBA in Finance & Entrepreneurial Management from the Wharton School, University of Pennsylvania, and a B.Sc. in Computer Engineering from Obafemi Awolowo University, Nigeria.
 
@@ -123,7 +124,7 @@ export default function AboutPage() {
         <div className="hero-lp-inner">
           <div className="lp-badge">
             <span className="bdot" />
-            Our Story · Silver Spring, MD · Founded 2014
+            Our Story · Silver Spring, MD · Founded 2015
           </div>
           <h1
             style={{
@@ -150,14 +151,14 @@ export default function AboutPage() {
               marginBottom: '28px',
             }}
           >
-            Vitalis HealthCare was founded in 2014 — one year after our founder
+            Vitalis HealthCare was founded in 2015, after our founder
             lost his mother. Not in grief alone, but in gratitude. Because the
             caregivers who were with her at the end didn&apos;t treat her like a
             patient. They treated her like their own family.
           </p>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
             {[
-              'Founded 2014',
+              'Founded 2015',
               'MDH OHCQ Licensed #3879R',
               'Maryland Dept. of Health Regulated',
               '3× Best of Home Care Employer',
@@ -250,7 +251,7 @@ export default function AboutPage() {
                     color: 'var(--muted)',
                   }}
                 >
-                  Vitalis was founded in 2014 and has grown steadily to become
+                  Vitalis was founded in 2015 and has grown steadily to become
                   one of Maryland&apos;s most trusted home care agencies — winning{' '}
                   <strong style={{ color: 'var(--g-bd)' }}>
                     Home Care Pulse&apos;s Best of Home Care Employer of Choice
@@ -582,8 +583,8 @@ export default function AboutPage() {
               },
               {
                 badge: 'BCHD Contracted',
-                h: 'Baltimore County Health Department Recognized',
-                p: 'We are a recognized provider serving Baltimore County through the BCHD network — held to the same accountability standards that govern our work throughout Maryland.',
+                h: 'Baltimore City Health Department Contractor',
+                p: 'Vitalis is contracted with the Baltimore City Health Department (BCHD) to provide in-home aide services to city residents, alongside our work across Maryland.',
               },
               {
                 badge: 'Best of Home Care 2022–2024',

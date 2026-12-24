@@ -7,6 +7,7 @@ import Image from 'next/image'
 const navLinks = [
   { href: '/services/companion-care', label: 'Services' },
   { href: '/#conditions', label: 'Conditions' },
+  { href: '/home-care', label: 'Areas' },
   { href: '/about', label: 'About Us' },
   { href: '/testimonials', label: 'Testimonials' },
   { href: '/blog', label: 'Blog' },

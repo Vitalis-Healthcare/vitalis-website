@@ -4,6 +4,7 @@ import Nav from '@/components/Nav'
 import TrustBar from '@/components/TrustBar'
 import Footer from '@/components/Footer'
 import CTASection from '@/components/CTASection'
+import { SITE, BUSINESS_ID, businessSchema } from '@/lib/data/business'
 
 export const metadata: Metadata = {
   title: { absolute: 'Vitalis HealthCare | Home Care in Silver Spring, MD' },
@@ -25,6 +26,14 @@ export const metadata: Metadata = {
   },
 }
 
+const homeSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    businessSchema,
+    { '@type': 'WebSite', '@id': `${SITE}/#website`, url: SITE, name: 'Vitalis HealthCare Services', publisher: { '@id': BUSINESS_ID }, inLanguage: 'en-US' },
+  ],
+}
+
 const S = {
   heroSection: { background: 'linear-gradient(135deg,#f0f7e8 0%,#e4f1d4 100%)', padding: '80px 48px 72px', display: 'grid', gridTemplateColumns: '1.1fr 0.9fr', gap: '56px', alignItems: 'center' } as React.CSSProperties,
   h1: { fontFamily: 'var(--font-lora),Georgia,serif', fontSize: '44px', fontWeight: 500, lineHeight: 1.18, color: 'var(--text)', marginBottom: '22px' } as React.CSSProperties,
@@ -35,6 +44,7 @@ const S = {
 export default function HomePage() {
   return (
     <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeSchema) }} />
       <Nav />
 
       {/* ── HERO ── */}

@@ -11,7 +11,7 @@ const defaultItems: TrustItem[] = [
   { label: 'MDH OHCQ Licensed', value: 'RSA Level 3 · License #3879R' },
   { label: 'Regulated by', value: 'Maryland Dept. of Health' },
   { label: 'Network', value: 'CareScout Approved' },
-  { label: 'Contract', value: 'BCHD · Montgomery County' },
+  { label: 'Contract', value: 'Baltimore City Health Dept. (BCHD)' },
   { label: 'Payment', value: 'VA · Medicaid · LTC · Private Pay' },
   { label: 'Call Us', value: '24 Hours · 7 Days' },
 ]
