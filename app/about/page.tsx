@@ -104,6 +104,28 @@ Today Happi oversees client scheduling, caregiver coordination, supervisory visi
 
 But beyond the credentials, Peace is a connector. She genuinely cares about the families she meets in the field — and she's often the first Vitalis person a family encounters, setting the tone for the trust we work hard to earn every day.`,
   },
+  {
+    initials: 'IA',
+    name: 'Inyang Archibong',
+    nick: '',
+    role: 'Senior Care Advocate',
+    tag: 'Family Support',
+    photo: '/team/inyang.jpg',
+    bio: `When a family calls Vitalis about care, Inyang is often the first person they speak with. As a Senior Care Advocate, she takes the time to hear what is happening at home, answers questions in plain language, and helps each family understand the next step.
+
+She brings more than 12 years of experience in business development, communication, and client relationships, including founding and leading her own companies in medical supplies and interior design. Inyang holds a B.Sc. in Economics from the University of Abuja, Nigeria.`,
+  },
+  {
+    initials: 'JB',
+    name: 'Jessica Banta',
+    nick: '',
+    role: 'Administrative Assistant',
+    tag: 'Office Support',
+    photo: '/team/jessica.jpg',
+    bio: `Jessica helps make sure no call or message goes unanswered. She takes calls, returns the ones we missed, and sees that every question reaches the right person on our team.
+
+Before Vitalis, she spent more than three years supporting healthcare organizations in the United States, where she scheduled nurses and nurses' aides for skilled nursing care and led a team. She has also taught college courses. Jessica holds a Bachelor of Science in Psychology, cum laude, from Cavite State University in the Philippines.`,
+  },
 ]
 
 export default function AboutPage() {
