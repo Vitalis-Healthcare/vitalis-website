@@ -227,7 +227,7 @@ export default function HomePage() {
           <div style={{ textAlign: 'center', marginBottom: '44px' }}>
             <p className="sec-label">What families say</p>
             <h2 className="sec-h">Don&apos;t take our word for it</h2>
-            <p className="sec-p" style={{ maxWidth: '520px', marginInline: 'auto' }}>Real words from clients and caregivers.</p>
+            <p className="sec-p" style={{ maxWidth: '520px', marginInline: 'auto' }}>Real words from clients and caregivers. The survey quotes were collected by Activated Insights, an independent company.</p>
           </div>
           <div className="grid-2col" style={{ display: 'grid', gridTemplateColumns: 'repeat(2,1fr)', gap: '20px' }}>
             {[Q.harderShort, Q.aAyala, Q.bDavis, Q.mArmelle].map(({ quote, who }) => (
