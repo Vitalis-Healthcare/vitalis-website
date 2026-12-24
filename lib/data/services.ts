@@ -1,3 +1,4 @@
+import { Q, type SurveyQuote } from './survey-quotes'
 export interface ServiceFeature {
   heading: string
   body: string
@@ -27,7 +28,7 @@ export interface ServiceData {
   whatIncludes: ServiceFeature[]
   howWeDeliver: ServiceFeature[]
   faqs: FAQ[]
-  testimonial?: { name: string; location: string; quote: string }
+  testimonial?: SurveyQuote
   relatedServices: { name: string; slug: string }[]
   relatedConditions: { name: string; slug: string }[]
 }
@@ -75,7 +76,7 @@ export const services: ServiceData[] = [
       { q: 'What if my loved one doesn\'t want a stranger in their home?', a: 'This is very common — especially for seniors who value their independence. We approach this gradually. Our case manager will do an introductory visit, and we encourage the first few companion visits to be low-key. Most clients who were initially resistant become genuinely close to their companion within a few weeks.' },
       { q: 'Can the same companion cover multiple days and different tasks each visit?', a: 'Yes. Companion care visits are flexible by design. One day might be errands and a walk; another might be meal prep and conversation. We build a care plan around your loved one\'s weekly routine and the companion adapts accordingly.' },
     ],
-    testimonial: { name: 'E. Adaku', location: 'Silver Spring, MD', quote: 'The companion they sent became like a member of our family. She brought warmth and routine back into my mother\'s days. I cannot overstate how much that changed things for all of us.' },
+    testimonial: Q.puzzles,
     relatedServices: [
       { name: 'Personal Care', slug: 'personal-care' },
       { name: 'Skilled Nursing', slug: 'skilled-nursing' },
@@ -127,7 +128,7 @@ export const services: ServiceData[] = [
       { q: 'Does Maryland Medicaid cover personal care services?', a: 'Yes. The Maryland Medicaid Waiver program may cover personal care services for qualifying individuals. VA benefits and Long-Term Care Insurance may also apply. We\'ll help you determine eligibility and navigate the process.' },
       { q: 'What if my loved one is uncomfortable with a particular aide?', a: 'Just tell us. We take this seriously and will find a replacement quickly. Your loved one\'s comfort and trust in their caregiver is non-negotiable. We also offer a full refund if you cancel service within 14 days of starting.' },
     ],
-    testimonial: { name: 'B. Davis', location: 'Silver Spring, MD', quote: 'They\'ve helped me with the things I couldn\'t manage alone — always respectfully, never making me feel like a burden. That matters more than I can say.' },
+    testimonial: Q.extraMile,
     relatedServices: [
       { name: 'Companion Care', slug: 'companion-care' },
       { name: 'Skilled Nursing', slug: 'skilled-nursing' },
@@ -179,7 +180,6 @@ export const services: ServiceData[] = [
       { q: 'Can your nurses work alongside home health agencies or hospital teams?', a: 'Yes. We regularly coordinate with home health agencies, hospital discharge teams, hospice providers, and specialist physicians. We believe the best outcomes come from integrated, communicative care teams.' },
       { q: 'What happens if a client\'s condition changes between nursing visits?', a: 'Our nurses provide education to family members on what to watch for and when to call. If a family notices a concerning change, they can call us 24 hours a day, 7 days a week, and we will assess and escalate to the physician if needed. In an emergency, always call 911 first.' },
     ],
-    testimonial: { name: 'S. McCoy', location: 'Montgomery County', quote: 'The nurse who cared for my mother after her surgery was exceptional. She caught a potential infection early, called the doctor herself, and prevented what could have been a serious setback. That\'s the difference professional nursing makes.' },
     relatedServices: [
       { name: 'Personal Care', slug: 'personal-care' },
       { name: 'Companion Care', slug: 'companion-care' },

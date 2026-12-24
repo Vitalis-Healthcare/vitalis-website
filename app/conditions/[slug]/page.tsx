@@ -150,9 +150,8 @@ export default async function ConditionPage({ params }: Props) {
       {testimonial && (<section className="sec">
         <div className="inner">
           <div className="testi-card" style={{ maxWidth: '680px', marginInline: 'auto' }}>
-            <div className="stars">★★★★★</div>
             <p style={{ fontFamily: 'var(--font-lora),Georgia,serif', fontSize: '16px', lineHeight: 1.7, color: 'var(--text)', marginBottom: '14px', fontStyle: 'italic' }}>&ldquo;{testimonial.quote}&rdquo;</p>
-            <p style={{ fontSize: '13px', color: 'var(--muted)' }}><strong style={{ color: 'var(--g-bd)' }}>{testimonial.name}</strong> · {testimonial.location}</p>
+            <p style={{ fontSize: '13px', color: 'var(--muted)' }}><strong style={{ color: 'var(--g-bd)' }}>{testimonial.who}</strong></p>
           </div>
         </div>
       </section>)}

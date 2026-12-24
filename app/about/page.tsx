@@ -1,3 +1,4 @@
+import { Q } from '@/lib/data/survey-quotes'
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Nav from '@/components/Nav'
@@ -622,7 +623,6 @@ export default function AboutPage() {
       <section className="sec" style={{ background: 'var(--g-lt)' }}>
         <div className="inner">
           <div className="testi-card" style={{ maxWidth: '700px', marginInline: 'auto' }}>
-            <div className="stars">★★★★★</div>
             <p
               style={{
                 fontFamily: 'var(--font-lora),Georgia,serif',
@@ -633,16 +633,10 @@ export default function AboutPage() {
                 fontStyle: 'italic',
               }}
             >
-              &ldquo;Following a poor experience with our previous agency, we
-              reviewed multiple proposals before settling with Vitalis — because
-              of the attention to detail and professionalism with which they
-              handled our assessment. All our expectations have been exceeded and
-              we have seen our health situation improve dramatically. We strongly
-              recommend Vitalis to anyone needing high-quality, affordable home
-              care.&rdquo;
+              &ldquo;{Q.recommend.quote}&rdquo;
             </p>
             <p style={{ fontSize: '13px', color: 'var(--muted)' }}>
-              <strong style={{ color: 'var(--g-bd)' }}>E. Adaku</strong> · Active Client, Silver Spring MD
+              <strong style={{ color: 'var(--g-bd)' }}>{Q.recommend.who}</strong>
             </p>
           </div>
         </div>

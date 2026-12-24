@@ -1,3 +1,4 @@
+import { Q } from '@/lib/data/survey-quotes'
 import type { Metadata } from 'next'
 import Image from 'next/image'
 import Nav from '@/components/Nav'
@@ -226,19 +227,13 @@ export default function HomePage() {
           <div style={{ textAlign: 'center', marginBottom: '44px' }}>
             <p className="sec-label">What families say</p>
             <h2 className="sec-h">Don&apos;t take our word for it</h2>
-            <p className="sec-p" style={{ maxWidth: '520px', marginInline: 'auto' }}>These are real words from real clients and caregivers who have been part of the Vitalis family.</p>
+            <p className="sec-p" style={{ maxWidth: '520px', marginInline: 'auto' }}>Real words from clients and caregivers.</p>
           </div>
           <div className="grid-2col" style={{ display: 'grid', gridTemplateColumns: 'repeat(2,1fr)', gap: '20px' }}>
-            {[
-              { stars: '★★★★★', q: '"After a poor experience with our previous agency, we settled with Vitalis because of the attention to detail and professionalism. Our health situation has improved dramatically. We strongly recommend Vitalis to anyone needing high-quality, affordable home care."', who: 'E. Adaku', role: 'Active Client, Silver Spring MD' },
-              { stars: '★★★★★', q: '"They care about us and the clients. I have had the same client for a long time. I go there every time and she is waiting for me to help her. She loves it — and so do I."', who: 'A. Ayala', role: 'Caregiver' },
-              { stars: '★★★★★', q: '"I like that they have good caregivers. They\'ve helped me with little things like making the bed. I like that they are understanding when I call in. They always listen."', who: 'B. Davis', role: 'Active Client, Silver Spring MD' },
-              { stars: '★★★★★', q: '"They are always responsive to our needs. They tell you about the client and ask if you\'d like to work with them. They send out refresher training which is very helpful."', who: 'M. Armelle', role: 'Caregiver' },
-            ].map(({ stars, q, who, role }) => (
-              <div key={who} className="testi-card">
-                <div className="stars">{stars}</div>
-                <p style={{ fontFamily: 'var(--font-lora),Georgia,serif', fontSize: '15px', lineHeight: 1.7, color: 'var(--text)', marginBottom: '14px', fontStyle: 'italic' }}>{q}</p>
-                <p style={{ fontSize: '12px', color: 'var(--muted)' }}><strong style={{ color: 'var(--g-bd)' }}>{who}</strong> · {role}</p>
+            {[Q.harderShort, Q.aAyala, Q.bDavis, Q.mArmelle].map(({ quote, who }) => (
+              <div key={quote} className="testi-card">
+                <p style={{ fontFamily: 'var(--font-lora),Georgia,serif', fontSize: '15px', lineHeight: 1.7, color: 'var(--text)', marginBottom: '14px', fontStyle: 'italic' }}>&ldquo;{quote}&rdquo;</p>
+                <p style={{ fontSize: '12px', color: 'var(--muted)' }}><strong style={{ color: 'var(--g-bd)' }}>{who}</strong></p>
               </div>
             ))}
           </div>

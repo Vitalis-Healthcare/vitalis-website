@@ -1,3 +1,4 @@
+import { Q, SURVEY_SOURCE } from '@/lib/data/survey-quotes'
 import type { Metadata } from 'next'
 import Nav from '@/components/Nav'
 import TrustBar from '@/components/TrustBar'
@@ -151,19 +152,14 @@ export default function CareersPage() {
               <p className="sec-label">From our caregivers</p>
               <h2 className="sec-h">Don&apos;t take our word for it</h2>
               <p className="sec-p" style={{ marginTop: '8px' }}>
-                These words come directly from caregivers who have been part of the Vitalis team — in their own words, unedited.
+                What our caregivers said, in their own words. {SURVEY_SOURCE}
               </p>
             </div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '16px' }}>
-              {[
-                { q: '"It\'s the best company to work for. All nurses in the United States should come work here. My clients and their families are always very nice to me."', who: 'A. Komara', role: 'Vitalis Caregiver' },
-                { q: '"They care about us and the clients as well. I have had the same client for a long time. I go there every time and she is waiting for me to help her."', who: 'A. Ayala', role: 'Vitalis Caregiver' },
-                { q: '"They are always responsive to our needs. They send out refresher training which is very helpful. You feel like part of a real team."', who: 'M. Armelle', role: 'Vitalis Caregiver' },
-              ].map(({ q, who, role }) => (
-                <div key={who} style={{ background: '#fff', borderRadius: '12px', border: '1px solid var(--border)', padding: '20px' }}>
-                  <div className="stars" style={{ fontSize: '13px', marginBottom: '8px' }}>★★★★★</div>
-                  <p style={{ fontFamily: 'var(--font-lora),Georgia,serif', fontSize: '14px', lineHeight: 1.7, color: 'var(--text)', fontStyle: 'italic', marginBottom: '10px' }}>{q}</p>
-                  <p style={{ fontSize: '12px', color: 'var(--muted)' }}><strong style={{ color: 'var(--g-bd)' }}>{who}</strong> · {role}</p>
+              {[Q.aAyala, Q.mArmelle, Q.bSampson, Q.bestCompany].map(({ quote, who }) => (
+                <div key={quote} style={{ background: '#fff', borderRadius: '12px', border: '1px solid var(--border)', padding: '20px' }}>
+                  <p style={{ fontFamily: 'var(--font-lora),Georgia,serif', fontSize: '14px', lineHeight: 1.7, color: 'var(--text)', fontStyle: 'italic', marginBottom: '10px' }}>&ldquo;{quote}&rdquo;</p>
+                  <p style={{ fontSize: '12px', color: 'var(--muted)' }}><strong style={{ color: 'var(--g-bd)' }}>{who}</strong></p>
                 </div>
               ))}
             </div>
