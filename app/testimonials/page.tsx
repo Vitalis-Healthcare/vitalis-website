@@ -95,10 +95,13 @@ export default function TestimonialsPage() {
           <p className="sec-label">From our clients & families</p>
           <h2 className="sec-h" style={{ marginBottom: '10px' }}>What families say about the care their loved ones receive</h2>
           <p style={{ fontSize: '14px', color: 'var(--muted)', marginBottom: '32px' }}>
-            The first letter is from our very first clients. The other quotes come from interviews by Activated Insights (formerly Home Care Pulse), an independent survey company, and each of those clients agreed that we may share their words.
+            The first two are letters from families, the first from our very first clients. The other quotes come from interviews by Activated Insights (formerly Home Care Pulse), an independent survey company, and each of those clients agreed that we may share their words.
           </p>
           <div style={{ marginBottom: '20px' }}>
             <TestiCard {...Q.harder} />
+          </div>
+          <div style={{ marginBottom: '20px' }}>
+            <TestiCard {...Q.nicole} />
           </div>
           <div className="grid-3col" style={{ display: 'grid', gridTemplateColumns: 'repeat(3,1fr)', gap: '20px' }}>
             {clientTestimonials.map((t, i) => (
